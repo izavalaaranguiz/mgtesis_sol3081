@@ -1,0 +1,9 @@
+especificacion,grupo,cantidad,tipo,media,q025,q975
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β destino,Lazos cercanos,-0.187178966065,-0.20827329575,-0.16664661475
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β origen,Lazos cercanos,-0.132337866136,-0.151692897,-0.11355168925
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β destino − β origen,Lazos cercanos,-0.054841099929,-0.08656417175000002,-0.022983403749999996
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,ω_prop promedio,Lazos cercanos,0.2341846570944829,-0.10030551204892157,0.2937633586655066
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β destino,Conocidos,-0.09507553693075,-0.11560770225,-0.07380334517499999
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β origen,Conocidos,-0.08426002553275,-0.10250626725,-0.06647820857499999
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β destino − β origen,Conocidos,-0.010815511398,-0.04130399224999999,0.020287017125000015
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,ω_prop promedio,Conocidos,0.10493199926468934,0.012399838914902008,0.15753475770374362

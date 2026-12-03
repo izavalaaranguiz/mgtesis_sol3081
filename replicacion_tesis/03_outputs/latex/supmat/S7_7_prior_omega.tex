@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Sensibilidad al prior de la sobredispersión}
+\label{tab:S7_prior_omega}
+\begin{adjustbox}{max width=\linewidth}
+\begin{threeparttable}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Cantidad} & \textbf{$\omega_k-1\sim\mathrm{Gamma}(2;\,0{,}5)$ (oficial)} & \textbf{$1/\omega_k\sim\mathrm{U}(0,1)$} \\
+\midrule
+\multicolumn{3}{l}{\textit{Lazos cercanos}} \\
+$\beta$ destino & $-$0,186 [$-$0,208; $-$0,166] & $-$0,187 [$-$0,208; $-$0,167] \\
+$\beta$ origen & $-$0,132 [$-$0,152; $-$0,112] & $-$0,132 [$-$0,152; $-$0,114] \\
+$\omega_k$ basal, promedio & 2,08 & 2,04 \\
+$\omega_k$ basal, mínimo (ocupación) & 1,11 (Electricistas (43)) & 1,08 (Electricistas (43)) \\
+$\omega^{\text{prop}}$ promedio & 0,226 & 0,234 \\
+Correlación de $\omega^{\text{prop}}_k$ entre priors & 0,999 & -- \\
+\addlinespace
+\multicolumn{3}{l}{\textit{Conocidos}} \\
+$\beta$ destino & $-$0,095 [$-$0,115; $-$0,075] & $-$0,095 [$-$0,116; $-$0,074] \\
+$\beta$ origen & $-$0,084 [$-$0,102; $-$0,066] & $-$0,084 [$-$0,103; $-$0,066] \\
+$\omega_k$ basal, promedio & 2,95 & 2,90 \\
+$\omega_k$ basal, mínimo (ocupación) & 1,88 (Mecánicos/as de autos (39)) & 1,85 (Mecánicos/as de autos (39)) \\
+$\omega^{\text{prop}}$ promedio & 0,101 & 0,105 \\
+Correlación de $\omega^{\text{prop}}_k$ entre priors & 0,999 & -- \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item \textit{Nota:} Mismos modelos, datos y configuración de muestreo; solo cambia el prior de $\omega_k$ (Sección~\ref{sec:S2}). Medias posteriores e IC al 95\%.
+\end{tablenotes}
+\end{threeparttable}
+\end{adjustbox}
+\end{table}

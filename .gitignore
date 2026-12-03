@@ -23,3 +23,12 @@ Thumbs.db
 *.sav
 *.rds
 *.csv.gz
+
+# Material de replicacion: datos de la encuesta (no se pueden publicar)
+replicacion_tesis/00_inputs/data_fondecyt.sav
+replicacion_tesis/03_outputs/datos/datos_modelo.rds
+*.sav
+replicacion_tesis/00_inputs/casen_2024.RData
+*.exe
+!replicacion_tesis/replicacion_tesis.Rproj
+!replicacion_tesis/03_outputs/estimaciones/**/*.rds

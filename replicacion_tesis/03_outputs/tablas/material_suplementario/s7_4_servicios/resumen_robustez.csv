@@ -1,0 +1,9 @@
+especificacion,grupo,cantidad,tipo,media,q025,q975
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β destino,Lazos cercanos,-0.1950689408975,-0.21848747624999998,-0.17240313225
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β origen,Lazos cercanos,-0.135226914375,-0.15516664175000003,-0.11612640275
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β destino − β origen,Lazos cercanos,-0.0598420265225,-0.09440516699999998,-0.025360982
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,ω_prop promedio,Lazos cercanos,0.23807853826176936,0.12344654191480449,0.2946496760020154
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β destino,Conocidos,-0.0925399143585,-0.114273841,-0.070576086325
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β origen,Conocidos,-0.089696739259,-0.1079632065,-0.071682175375
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β destino − β origen,Conocidos,-0.0028431750994999997,-0.0353035563,0.02956798827500001
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,ω_prop promedio,Conocidos,0.11322817956041727,0.014793934436040945,0.16734678592200494

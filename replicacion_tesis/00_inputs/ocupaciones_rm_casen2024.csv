@@ -1,0 +1,407 @@
+oficio_codigo,oficio_descriptor,personas_expandidas,porcentaje
+5223,"Vendedores y asistentes de venta de tiendas, almacenes y puestos de mercado",158665,3.6823434803849326
+9112,"Auxiliares de aseo de oficinas, hoteles y otros establecimientos",121058,2.809549283385997
+9111,Trabajadores de casa particular y asistentes domésticos,106833,2.479411344908855
+4321,Empleados encargados del control de abastecimiento e inventario,100615,2.335102191907037
+8322,"Conductores de automóviles, taxis y camionetas",98755,2.2919347707775124
+5414,Guardias de seguridad,98411,2.2839511186976433
+5211,Vendedores en quioscos o puestos de feria,98358,2.282721079278361
+5221,"Comerciantes y dueños - operadores de locales comerciales, tiendas, almacenes y mercados",86734,2.012947905509764
+8332,Conductores de camiones pesados y de alto tonelaje,66119,1.5345089879908698
+5120,Cocineros,59595,1.3830980979645169
+2411,Contadores,58704,1.3624195107460189
+3343,Secretarios administrativos y ejecutivos,57445,1.3332002724653356
+3221,Técnicos y auxiliares paramédicos de enfermería,54774,1.2712109273917014
+2149,Otros ingenieros no clasificados previamente,51517,1.1956215238331742
+2611,Abogados,48618,1.1283406884275338
+2341,Profesores de educación básica,45621,1.0587854405107682
+5230,Vendedores de entrada (entretenciones y eventos deportivos) y cajeros de comercio,43986,1.0208398848404605
+7115,Carpinteros de obra,42958,0.9969817617645728
+7512,"Panaderos, pasteleros y confíteros",42902,0.995682097472501
+7231,Mecánicos y reparadores de vehículos de motor,41760,0.9691782292306104
+5153,Conserjes,37465,0.8694986196868969
+1420,"Directores, gerentes y administradores de comercios al por mayor y al por menor",37055,0.8599832204056577
+2310,Profesores de la educación superior,36656,0.8507231123246468
+5131,Garzones de mesa,36540,0.848030950576784
+9334,Reponedores de estanterías,36003,0.8355680983474536
+6113,"Agricultores y trabajadores calificados de huertas, invernaderos, viveros y jardines",35350,0.8204130843702604
+2221,Enfermeros profesionales,34050,0.7902423061614531
+2634,Psicólogos,33454,0.7764101647672614
+2431,Profesionales de la publicidad y la comercialización,30693,0.7123320735099407
+5141,Peluqueros,29673,0.6886596167614919
+2142,"Ingenieros civiles, ingenieros en construcción y constructores civiles",29189,0.6774268039514436
+9313,Obreros de la construcción de edificios,29034,0.6738295188573166
+7212,Soldadores y oxicortadores,28619,0.6641980781214281
+2512,Desarrolladores de software,28020,0.6502963118544469
+8331,Conductores de buses y trolebuses,27400,0.6359071714779387
+8160,"Operadores de máquinas para elaborar alimentos, bebidas y cigarrillos",27082,0.6285269349622459
+2330,Profesores de educación media,26879,0.623815651903486
+7131,Pintores y empapeladores de paredes,26786,0.6216572808470098
+7411,Electricistas de obras,26777,0.6214484062286412
+5311,Cuidadores de niños en instituciones y a domicilios,26743,0.6206593243370262
+2166,Diseñadores gráficos y de multimedia,26204,0.608150055525836
+9211,Obreros de explotaciones agrícolas,26007,0.6035780222126552
+4110,Trabajadores de tareas administrativas generales,25738,0.5973349919525252
+3611,Técnicos en educación parvularia,24970,0.579511024518399
+9520,Vendedores ambulantes (excluyendo comida de consumo inmediato),24920,0.5783506099719063
+3334,Agentes inmobiliarios,24791,0.5753567404419555
+2511,Analistas de sistemas,24421,0.5667696727979104
+5142,Cosmetólogos y especialistas en tratamiento de belleza,23974,0.5563955667522665
+5222,"Supervisores de locales comerciales, tiendas y almacenes",23694,0.5498972452919081
+9333,Obreros de carga,22727,0.5274548279627415
+3313,Técnicos y asistentes en contabilidad,22712,0.5271067035987936
+9411,Cocineros de comida rápida,22603,0.5245769998874398
+5244,Vendedores por internet y otros medios de comunicación,22534,0.52297562781328
+2141,Ingenieros industriales y de producción,22289,0.5172895965354664
+7233,Mecánicos y reparadores de máquinas agrícolas e industriales,22146,0.5139708109324975
+2423,Especialistas en políticas y servicios de personal,21927,0.50888819521886
+2421,Especialistas y asesores de gestión,21770,0.5052444935428733
+7112,Albañiles,21288,0.4940580973146847
+2161,Arquitectos,21284,0.4939652641509653
+1330,"Directores, gerentes y administradores de servicios de tecnología de la información y las comunicaciones",21196,0.4919229345491383
+1412,"Directores, gerentes y administradores de restaurantes",20582,0.47767304391820936
+2212,Médicos especialistas,20419,0.4738900924966435
+7126,Gásfiter e instaladores de tuberías,20215,0.46915560114695376
+2635,Profesionales del trabajo social,20130,0.4671828964179163
+2359,Otros profesionales de la educación no clasificados previamente,19944,0.4628661543049639
+9321,Empacadores manuales,19808,0.4597098267385041
+2422,Especialistas en políticas de administración,19712,0.45748183080923827
+5322,Trabajadores de los cuidados personales a domicilio,19660,0.456274999680886
+3321,Agentes de seguros y ejecutivos de fondos de pensiones,19355,0.4491964709472812
+8321,Conductores de motocicletas,18236,0.4232263933967771
+3322,"Representantes comerciales (excepto venta de productos y servicios industriales, farmacéuticos y de tecnologías de la información y las comunicaciones)",18011,0.41800452793756043
+1321,"Directores, gerentes y administradores de industrias manufactureras",17811,0.41336286975159003
+8344,Operadores de autoelevadoras y montacargas,17777,0.4125737878599751
+9412,Ayudantes de cocina,17685,0.41043862509442874
+2342,Educadores de párvulos,17631,0.40918537738421673
+1439,"Directores, gerentes y administradores de otros servicios no clasificados previamente",16865,0.3914078265319503
+7111,Constructores de casas,16634,0.3860467113271545
+4222,Empleados de centros de llamadas de informaciones,16615,0.3856057537994873
+2642,Periodistas,16537,0.38379550710695887
+5312,Asistentes de aulas e inspectores de patio,16524,0.3834937993248708
+7522,Ebanistas y mueblistas,16354,0.379548389866796
+4323,Empleados de servicios de transporte,16099,0.3736302756796838
+3123,Supervisores de la construcción,15933,0.3697776993853284
+2243,Ingenieros en prevención de riesgos y otros profesionales de la seguridad e higiene laboral y ambiental,15577,0.3615155478143012
+3323,Agentes responsables de adquisiciones,15508,0.3599141757401414
+3344,Secretarios médicos,15106,0.350584442786341
+2351,Especialistas en métodos pedagógicos,14801,0.34350591405273617
+2241,Dentistas,14709,0.34137075128718986
+2352,Educadores para necesidades especiales,14696,0.34106904350510175
+7533,Costureros y bordadores,14574,0.33823763201165985
+1324,"Directores, gerentes y administradores de empresas de abastecimiento, almacenamiento y distribución",14554,0.3377734661930628
+3312,Ejecutivos de préstamos y créditos,14212,0.3298362306950535
+2519,Otros desarrolladores y analistas de software y multimedia no clasificados previamente,14173,0.3289311073487893
+2413,Analistas financieros,14062,0.32635498705557575
+7422,Instaladores y reparadores en tecnología de la información y las comunicaciones,13274,0.30806685380285254
+5249,Otros vendedores no clasificados previamente,12799,0.2970429156111729
+9621,"Mensajeros, estafetas, maleteros y repartidores de folletos y diarios a domicilio",12669,0.2940258377902922
+1212,"Directores, gerentes y administradores de recursos humanos",12187,0.28283944156210367
+7531,"Sastres, modistos, peleteros y sombrereros",12077,0.28028652955982
+4214,Cobradores,11900,0.27617866206523617
+1323,"Directores, gerentes y administradores de construcción",11851,0.27504145580967343
+5212,Vendedores ambulantes de productos comestibles de consumo inmediato (elaboración propia),11780,0.273393667153654
+2151,Ingenieros eléctricos,11779,0.2733704588627241
+2244,Kinesiólogos,11715,0.2718851282432136
+5412,Carabineros,11139,0.258517152667619
+4225,"Empleados de informaciones, reclamos o sugerencias",10896,0.252877537971665
+7511,Carniceros y pescaderos,10607,0.24617034189293782
+7127,Mecánicos de instalaciones de refrigeración y aire acondicionado,10535,0.24449934494598852
+5246,Vendedores de comida al mostrador,10492,0.24350138843600488
+2211,Médicos generales,10426,0.24196964123463466
+7322,Impresores,10142,0.23537848661055674
+1346,"Directores, gerentes y administradores de servicios financieros",9947,0.23085286987923564
+8342,Operadores de máquinas de movimiento de tierras,9932,0.23050474551528788
+1345,"Directores, gerentes y administradores de servicios de educación",9879,0.22927470609600573
+4419,Otro personal de apoyo administrativo no clasificado previamente,9872,0.2291122480594968
+1211,"Directores, gerentes y administradores de finanzas",9682,0.22470267278282494
+2248,Terapeutas ocupacionales,9613,0.22310130070866516
+4416,Empleados y asistentes de recursos humanos,9485,0.22013063946964415
+3422,"Entrenadores, instructores y árbitros de actividades deportivas",9444,0.2191790995415202
+3512,Técnicos en asistencia al usuario de tecnología de la información y las comunicaciones,9414,0.21848285081362465
+4311,Auxiliares y ayudantes de registros de contabilidad y cálculo de costos,9369,0.21743847772178132
+7122,"Instaladores de parqué, cerámicas, baldosas y alfombras",9331,0.21655656266644696
+7412,Mecánicos y ajustadores electricistas,9310,0.21606918855692006
+3251,Técnicos y auxiliares paramédicos en odontología,9212,0.2137947760457946
+3521,Técnicos de radiodifusión y grabación audiovisual,9034,0.20966370026028097
+2247,Tecnólogos médicos,8894,0.20641453953010172
+2230,Veterinarios,8799,0.20420975189176582
+2144,Ingenieros mecánicos,8748,0.20302612905434336
+2652,"Músicos, cantantes y compositores",8662,0.20103021603437612
+3113,Técnicos en electricidad,8653,0.20082134141600747
+2432,Profesionales de las relaciones públicas,8603,0.19966092686951487
+1221,"Directores, gerentes y administradores comercialización",8571,0.1989182615597596
+4226,Recepcionistas (funciones generales),8483,0.19687593195793265
+8183,"Operadores de máquinas de embalaje, embotellamiento y etiquetado",8418,0.1953673930474923
+3359,Agentes de la administración pública para la aplicación de la ley no clasificados previamente,8223,0.1908417763161712
+2513,Desarrolladores web y multimedia,8216,0.19067931827966222
+2412,Asesores financieros y en inversiones,8202,0.1903544022066443
+8142,Operadores de máquinas para fabricar productos de material plástico,7880,0.18288133252723202
+3434,Chefs,7790,0.18079258634354536
+5243,Representantes de ventas de puerta a puerta (venta a hogares),7733,0.17946971376054383
+2245,Dietistas y nutricionistas,7645,0.17742738415871687
+9622,Auxiliares de mantenimiento (pequeñas reparaciones),7577,0.17584922037548695
+1349,"Directores, gerentes y administradores de otros servicios profesionales no clasificados previamente",7516,0.17443351462876597
+5151,"Supervisores de mantenimiento y limpieza en oficinas, hoteles y otros establecimientos",7504,0.17415501513760775
+7213,Chapistas y caldereros,7500,0.17406218197388834
+5132,bármanes,7492,0.17387651564644954
+5164,Cuidadores de animales,7360,0.1708130212437091
+2242,Químicos farmaceúticos,7357,0.17074339637091954
+3341,Supervisores de oficina,7307,0.16958298182442696
+2632,"Sociólogos, antropólogos, geógrafos y arqueólogos",7286,0.16909560771490006
+4120,Secretarios generales,7172,0.16644986254889696
+7543,"Clasificadores, probadores de productos e inspectores de calidad (excluyendo alimentos y bebidas)",7108,0.16496453192938645
+9122,Limpiadores de vehículos,7043,0.1634559930189461
+7319,Artesanos no clasificados previamente,6995,0.1623419950543132
+2246,Fonoaudiólogos,6875,0.159557000142731
+2146,Ingenieros en minas y metalúrgicos,6817,0.1582109192687996
+2163,Diseñadores de productos y de vestuario,6781,0.15737542079532493
+3411,Técnicos de los servicios jurídicos,6668,0.15475288392025166
+3511,Técnicos en operaciones de tecnología de la información y las comunicaciones,6647,0.1542655098107248
+6112,Agricultores y trabajadores calificados de plantaciones de árboles y arbustos,6513,0.15115559882612464
+2145,Ingenieros químicos,6463,0.14999518427963204
+2132,Agrónomos y profesionales del ámbito forestal y pesquero,6451,0.14971668478847383
+6111,Agricultores y trabajadores calificados de cultivos extensivos,6411,0.14878835315127975
+5321,Trabajadores de los cuidados personales en instituciones,6345,0.14725660594990955
+5242,Promotores de tiendas,6336,0.1470477313315409
+7223,Reguladores y operarios de máquinas herramientas,6307,0.14637469089457517
+9613,Barrenderos,6227,0.14451802762018703
+1342,"Directores, gerentes y administradores de servicios de salud",6179,0.14340402965555415
+2433,Profesionales de ventas técnicas y médicas (excluyendo las TIC),6137,0.14242928143650038
+2514,Programadores de aplicaciones,5948,0.1380429144507584
+3331,Agentes de aduana,5940,0.13785724812331956
+8131,Operadores de plantas y máquinas para fabricar productos químicos,5882,0.13651116724938817
+7214,Montadores de estructuras metálicas,5818,0.13502583662987766
+7318,"Artesanos de los tejidos, el cuero y materiales similares",5775,0.13402788011989403
+7421,Mecánicos y reparadores en electrónica,5760,0.13367975575594626
+1222,"Directores, gerentes y administradores de publicidad y relaciones públicas",5744,0.13330842310106863
+3115,Técnicos en ingeniería mecánica,5679,0.13179988419062827
+7114,Operarios en cemento armado,5654,0.13121967691738196
+3112,Técnicos en construcción y topógrafos,5599,0.1299432209162401
+3355,Inspectores y detectives de la Policía de Investigaciones (PDI),5542,0.12862034833323857
+3122,Supervisores de industrias manufactureras,5441,0.12627631094932354
+7313,"Joyeros, orfebres y plateros",5396,0.1252319378574802
+1112,Personal directivo de la administración pública,5367,0.1245588974205145
+3114,Técnicos en electrónica,5250,0.12184352738172184
+3332,Organizadores de conferencias y eventos,5158,0.11970836461617548
+2152,Ingenieros electrónicos,5020,0.11650562046785594
+9629,Otras ocupaciones elementales no clasificadas previamente,4997,0.11597182977646935
+4221,Empleados de agencias de viajes,4946,0.1147882069390469
+7515,"Catadores, clasificadores y controladores de calidad de alimentos y bebidas",4943,0.11471858206625735
+3212,Técnicos de laboratorios clínicos y servicios de sangre,4905,0.11383666701092299
+1120,Directores y gerentes generales de empresas,4898,0.11367420897441402
+1311,"Directores, gerentes y administradores de producción y operaciones agropecuarias y de silvicultura",4830,0.1120960451911841
+7119,Otros operarios de la construcción (obra gruesa) no clasificados previamente,4822,0.11191037886374529
+2521,Diseñadores y administradores de bases de datos,4814,0.11172471253630648
+2529,Otros especialistas en bases de datos y en redes de computadores no clasificados previamente,4760,0.11047146482609448
+4415,Empleados administrativos de archivos,4673,0.10845234351519736
+3342,Secretarios jurídicos,4611,0.10701342947754656
+3522,Técnicos de ingeniería de las telecomunicaciones,4588,0.10647963878615997
+7132,Barnizadores y pulverizadores de productos manufacturados,4521,0.1049246832938599
+9312,Obreros de obras públicas,4428,0.10276631223738368
+3435,Tatuadores,4412,0.10239497958250605
+5152,"Amas de llaves, mayordomos domésticos y dueños/administradores de pequeños establecimientos de alojamiento",4404,0.10220931325506724
+3513,Técnicos en redes y sistemas de computadores,4377,0.10158268939996125
+8153,Operadores de máquinas de coser,4269,0.09907619397953725
+3111,Técnicos en ciencias físicas y químicas,4168,0.09673215659562222
+2424,Especialistas en formación del personal,4158,0.0965000736863237
+3423,Instructores de acondicionamiento físico y actividades recreativas,4151,0.09633761564981475
+3431,Fotógrafos,4123,0.09568778350377889
+2143,Ingenieros mediambientales,4047,0.09392395339311016
+8343,Operadores de grúas y aparatos elevadores,4043,0.09383112022939075
+9611,Recolectores de basura y material reciclable,3960,0.09190483208221305
+2222,Profesionales de matronería,3924,0.09106933360873838
+4412,Carteros y empleados de servicios de correos y encomiendas,3835,0.08900379571598158
+9510,Trabajadores ambulantes de servicios,3822,0.0887020879338935
+3118,Delineantes y dibujantes técnicos,3791,0.0879826309150681
+5245,Bomberos de gasolineras,3765,0.08737921535089195
+3253,Podólogos,3735,0.0866829666229964
+3231,Profesionales y técnicos de las terapias complementarias,3731,0.08659013345927699
+3432,Diseñadores y decorador de interior,3724,0.08642767542276802
+3211,Técnicos y auxiliares paramédicos de radiología e imagenología y otros aparatos de diagnóstico y tratamiento médico,3545,0.08227339134632457
+2434,Profesionales de ventas de tecnología de la información y las comunicaciones (TIC),3529,0.08190205869144693
+7123,"Yeseros, estucadores y revocadores",3527,0.08185564210958723
+7232,Mecánicos y reparadores de motores de avión,3493,0.08106656021797227
+2622,Bibliotecarios y documentalistas de archivos,3462,0.08034710319914687
+8143,Operadores de máquinas para fabricar productos de papel,3453,0.0801382285807782
+3412,Técnico en trabajo social,3404,0.07900102232521546
+7314,"Alfareros (barro, arcilla y abrasivos)",3225,0.07484673824877199
+2641,Autores y otros escritores,3207,0.07442898901203467
+8341,Operadores de maquinaria agrícola y forestal móvil,3199,0.07424332268459584
+2659,Otros artistas creativos e interpretativos no clasificados previamente,3188,0.07398803148436747
+8122,"Operadores de máquinas de acabado de metales (pulidores, galvanizadores y recubridores de metales)",3158,0.07329178275647193
+4224,Recepcionistas de hoteles,3101,0.07196891017347037
+3255,Técnicos y asistentes fisioterapeutas,3074,0.07134228631836437
+2353,Otros profesores de idiomas,3065,0.07113341169999571
+9612,Clasificadores de desechos,2982,0.06920712355281801
+3311,Agentes de bolsa y otros servicios financieros,2945,0.0683484167884135
+4211,Cajeros de bancos y de oficinas de correo,2881,0.06686308616890298
+3215,Laboratoristas dentales o técnicos en prótesis dentales,2786,0.06465829853056707
+2153,Ingenieros en telecomunicaciones,2764,0.06414771613011032
+2651,Artistas de artes plásticas,2758,0.06400846638453121
+4132,Digitadores de datos,2711,0.06291767671082818
+5111,Auxiliares de servicio a bordo de aeronaves y barcos,2698,0.0626159689287401
+3439,Otros técnicos en actividades culturales y artísticas no clasificados previamente,2677,0.06212859481921321
+3339,Otros agentes de servicios comerciales no clasificados previamente,2646,0.06140913780038781
+2355,otros profesores de artes,2626,0.060944971981790774
+7534,Tapiceros,2584,0.059970223762737
+9214,Ayudantes de jardinería y horticultura,2579,0.05985418230808774
+3259,Otros técnicos de la salud no clasificados previamente,2566,0.05955247452599967
+4223,Telefonistas,2557,0.059343599907631
+3121,Supervisores de minas,2526,0.058624142888805596
+2120,Matemáticos y estadísticos,2499,0.057997519033699596
+3213,Técnicos y asistentes farmacéuticos,2414,0.0560248143046622
+8157,Operadores de máquinas de lavanderías,2412,0.05597839772280249
+7222,Herramentistas,2392,0.05551423190420546
+7234,Reparadores de bicicletas,2382,0.05528214899490694
+7215,Aparejadores y empalmadores de cables no eléctricos,2365,0.05488760804909946
+7413,Instaladores y reparadores de líneas eléctricas,2339,0.05428419248492331
+1431,"Directores, gerentes y administradores de centros deportivos, de esparcimiento y culturales",2338,0.054260984193993465
+1322,"Directores, gerentes y administradores de explotaciones mineras",2312,0.05365756862981732
+9129,Otro personal de limpieza no clasificado previamente,2304,0.0534719023023785
+7544,Fumigadores y otros controladores de plagas y malezas,2221,0.05154561415520081
+3257,Inspectores de la salud y técnicos en prevención de riesgos,2198,0.051011823463814214
+3333,Agentes de empleo y contratistas de personal,2196,0.05096540688195451
+2131,"Biólogos, botánicos, zoólogos, genetista y farmacólogos",2163,0.0501995332812694
+2654,"Directores de cine, radio y teatro",2132,0.049480076262443995
+5329,Otros trabajadores de los cuidados personales en instituciones y a domicilio no clasificados previamente,2079,0.04825003684316185
+2354,Otros profesores de música,2053,0.0476466212789857
+2249,Otros profesionales de la salud no clasificados previamente,1977,0.04588279116831697
+2523,Profesionales en redes de computadores,1973,0.045789958004597564
+2165,Cartógrafos y agrimensores,1920,0.04455991858531542
+4313,Empleados encargados de nóminas o registros de remuneraciones,1906,0.04423500251229749
+8211,Ensambladores de maquinaria mecánica,1888,0.04381725327556016
+8121,Operadores de instalaciones de procesamiento de metales,1866,0.04330667087510342
+2643,"Traductores, intérpretes de lengua de señas y lingüistas",1855,0.04305137967487505
+4227,"Entrevistadores de investigaciones de mercado, estudios de opinión pública y encuestadores",1824,0.042331922656049646
+1111,Miembros del poder ejecutivo y legislativo,1810,0.04200700658303172
+2631,Economistas,1796,0.0416820905100138
+3315,Tasadores,1758,0.04080017545467943
+2133,Profesionales de la protección medioambiental,1723,0.039987885272134614
+3142,Técnicos agropecuarios (incluyendo acuícolas),1723,0.039987885272134614
+2653,Bailarines y coreógrafos,1715,0.0398022189446958
+1213,"Directores, gerentes y administradores de políticas empresariales y planificación",1711,0.039709385780976394
+9329,Obreros de la industria manufacturera no clasificados previamente,1687,0.039152386798659955
+8141,Operadores de máquinas para fabricar productos de caucho,1675,0.038873887307501735
+9121,Lavadores y planchadores manuales,1673,0.03882747072564203
+5113,Guías de turismo,1660,0.038525762943553955
+8111,Mineros y operadores de instalaciones mineras,1650,0.038293680034255435
+2655,Actores,1635,0.03794555567030766
+2114,Geólogos y geofísicos,1633,0.037899139088447956
+110,Oficiales de las Fuerzas Armadas,1618,0.03755101472450018
+5241,"Modelos de moda, arte y publicidad",1614,0.037458181560780776
+2320,Profesores de educación media técnico profesional (especialidades) y de formación laboral,1590,0.03690118257846433
+3256,Técnicos y auxiliares paramédicos de alimentación,1557,0.036135308977779224
+3433,"Técnicos en galerías de arte, museos y bibliotecas",1493,0.03464997835826871
+8114,Operadores de máquinas para fabricar cemento y otros productos minerales,1485,0.03446431203082989
+2162,Arquitectos paisajistas,1482,0.03439468715804034
+2522,Administradores de sistemas,1478,0.03430185399432093
+7125,Cristaleros,1456,0.03379127159386419
+7323,Encuadernadores,1452,0.033698438430144785
+5413,Gendarmes,1451,0.03367523013921493
+3354,Agentes de servicios de tramitación y entrega de licencias y permisos,1414,0.03281652337481042
+6121,Criadores de ganado,1409,0.03270048192016116
+1411,"Directores, gerentes y administradores de hoteles",1348,0.0312847761734402
+2633,"Filósofos, historiadores y especialistas en ciencias políticas",1328,0.030820610354843164
+7124,Instaladores de material aislante y de insonorización,1316,0.030542110863684944
+6122,Avicultores y trabajadores calificados de la avicultura,1307,0.030333236245316277
+5163,Personal de pompas fúnebres y embalsamadores,1295,0.030054736754158054
+1219,"Otros directores, gerentes y administradores de servicios administrativos no clasificados previamente",1280,0.029706612390210278
+3119,Otros técnicos en ciencias físicas y en ingeniería no clasificados previamente,1277,0.029636987517420724
+7317,"Artesanos en madera, cestería y materiales similares",1268,0.029428112899052058
+3222,Técnicos y auxiliares paramédicos de esterilización,1248,0.02896394708045502
+3612,Técnicos en educación diferencial,1237,0.02870865588022665
+7532,Patronistas y cortadores de telas,1231,0.02856940613464754
+2636,Profesionales religiosos,1229,0.02852298955278784
+1114,"Dirigentes de organizaciones sociales y/o políticas (sindicatos, organizaciones sociales, partidos políticos, entre otras)",1223,0.02838373980720873
+210,Suboficiales de las Fuerzas Armadas,1216,0.028221281770699765
+7315,"Sopladores, modeladores, laminadores, cortadores y pulidores de vidrio",1197,0.027780324243032582
+3421,Atletas y deportistas,1174,0.02724653355164599
+9623,Recolectores de dinero en máquinas expendedoras de venta automática y lectores de medidores,1152,0.02673595115118925
+5161,Astrólogos y adivinadores,1114,0.025854036095854883
+8152,Operadores de telares y otras máquinas tejedoras,1107,0.02569157805934592
+3514,Técnicos de la web,1088,0.025250620531678737
+1223,"Directores, gerentes y administradores de investigación y desarrollo",1070,0.024832871294941404
+7312,Fabricantes y afinadores de instrumentos musicales,1051,0.02439191376727422
+3314,Técnicos de servicios estadísticos y metamáticos,1028,0.02385812307588763
+8159,Operadores de máquinas para fabricar productos textiles y artículos de piel y cuero no clasificados previamente,1028,0.02385812307588763
+310,Otros miembros de las Fuerzas Armadas,1017,0.02360283187565926
+8212,Ensambladores de equipos eléctricos y electrónicos,1014,0.023533207002869705
+3324,Corredores comerciales y consignatarios,1012,0.02348679042101
+1344,"Directores, generales y administradores de servicios de bienestar social",1008,0.023393957257290595
+3132,Operadores de incineradores y de instalaciones de tratamiento de agua,998,0.023161874347992075
+3240,Técnicos y asistentes veterinarios,962,0.022326375874517412
+3353,Agentes de servicios de prestaciones sociales,959,0.022256751001727856
+7514,"Operarios de la conservación de frutas, legumbres y verduras",949,0.02202466809242934
+5419,Otro personal de los servicios de protección no clasificados previamente,942,0.021862210055920376
+8189,Operadores de máquinas y de instalaciones fijas no clasificados previamente,916,0.02125879449174423
+7536,Zapateros,911,0.021142753037094973
+7311,mecánicos y reparadores de instrumentos de precisión,906,0.021026711582445713
+2113,Químicos,902,0.020933878418726307
+2134,Bioquímicos,901,0.020910670127796453
+2656,"Locutores de radio, televisión y otros medios de comunicación",884,0.020516129181988974
+8181,Operadores de instalaciones de vidrieriía y cerámica,859,0.01993592190874268
+6130,Productores y trabajadores calificados de explotaciones agropecuarias mixtas,853,0.019796672163163567
+8182,Operadores de máquinas de vapor y calderas,837,0.01942533950828594
+4312,"Auxiliares y ayudantes de servicios estadísticos, financieros y de seguros",832,0.01930929805363668
+4212,Receptores de apuestas,811,0.018821923944109795
+5165,Instructores de manejo,805,0.018682674198530685
+8172,Operadores de instalaciones de procesamiento de la madera,799,0.01854342445295157
+7513,Operarios de la elaboración de productos lácteos,788,0.0182881332527232
+7113,"Tronzadores, labrantes y grabadores de piedra",731,0.016965260669721653
+3254,Técnicos ópticos y contactólogos,711,0.016501094851124616
+7321,Tipógrafos,705,0.016361845105545506
+8219,Ensambladores no clasificados previamente,701,0.0162690119418261
+1343,"Directores, gerentes y administradores de servicios de cuidado de adultos mayores",690,0.01601372074159773
+8171,Operadores de instalaciones para la preparación de papel y de pasta para papel,667,0.015479930050211137
+4229,Otros empleados de servicios de información al cliente no clasificados previamente,650,0.015085389104403657
+3214,Técnicos de prótesis médicas,630,0.014621223285806622
+6210,Trabajadores forestales calificados,624,0.01448197354022751
+7549,Operarios de otros oficios no clasificados previamente,602,0.013971391139770771
+3153,Pilotos de aviación,538,0.012486060520260257
+8350,Tripulantes de cubierta de barco,535,0.012416435647470702
+3223,Ayudantes de ambulancia,521,0.012091519574452777
+2619,Otros profesionales del derecho no clasificados previamente,508,0.011789811792364704
+8311,Maquinistas de locomotoras,501,0.011627353755855743
+2612,Jueces,491,0.011395270846557224
+2111,Físicos y astrónomos,465,0.010791855282381078
+7316,"Pintores de carteles, pintores decorativos y grabadores",453,0.010513355791222857
+5411,Bomberos,452,0.010490147500293005
+3141,Técnicos en ciencias biológicas (excluyendo la medicina),440,0.010211648009134783
+8312,"Guardafrenos, guardagujas y agentes de maniobras",439,0.010188439718204932
+8113,Perforadores y sondistas de pozos,420,0.009747482190537747
+3352,Agentes de la administración tributaria,404,0.009376149535660119
+2164,Urbanistas e ingenieros de transporte y tránsito,394,0.0091440666263616
+5112,Revisores y cobradores de los transportes públicos,394,0.0091440666263616
+6114,Agricultores y trabajadores calificados de cultivos mixtos,384,0.008911983717063084
+9123,Limpiadores de ventanas,370,0.00858706764404516
+4411,Asistentes y ayudantes de bibliotecas,353,0.008192526698237678
+-66,Glosa no permite clasificación,351,0.008146110116377975
+3258,Quiroprácticos y osteópatas,333,0.0077283608796406425
+3413,Técnicos de los servicios religiosos,307,0.007124945315464496
+9331,Conductores de vehículos accionados a pedal o a brazo (no motorizados),300,0.006962487278955534
+3139,Técnicos en control de procesos no clasificados previamente,266,0.0061734053873405735
+9311,Obreros de la minería,260,0.006034155641761463
+3116,Técnicos en química industrial,252,0.005848489314322649
+9624,Acarreadores de agua y recolectores de leña,251,0.005825281023392797
+6123,Trabajadores calificados de la apicultura y la sericultura,236,0.00547715665944502
+4322,Empleados de cálculo de los insumos y materiales para la producción,227,0.005268282041076354
+3154,Controladores de tráfico aéreo,213,0.004943365968058429
+-88,No sabe,210,0.0048737410952688735
+1312,"Directores, gerentes y administradores de producción y operaciones de acuicultura y pesca",209,0.004850532804339022
+-99,No responde,205,0.004757699640619615
+3117,Técnicos en ingeniería de minas y metalurgia,197,0.0045720333131808
+7523,Operadores y reguladores de máquinas para trabajar la madera,192,0.004455991858531542
+7121,Instaladores o reparadores de techos,183,0.004247117240162876
+3131,Operadores de instalaciones de producción de energía,177,0.004107867494583765
+7221,Herreros y forjadores,170,0.0039454094580748025
+8112,Operadores de instalaciones de procesamiento de minerales y rocas,164,0.003806159712495692
+8156,"Operadores de máquinas para la fabricación de calzado, bolsos y accesorios de talabartería",161,0.0037365348397061368
+2147,Ingenieros biomédicos,151,0.003504451930407619
+8155,Operadores de máquinas de tratamiento de pieles y cueros,148,0.0034348270576180636
+2356,Instructores en tecnologías de la información,142,0.003295577312038953
+2621,Archivistas y curadores de museos,124,0.0028778280753016207
+9213,Obreros de explotaciones agropecuarias,122,0.0028314114934419174
+9212,Obreros de explotaciones ganaderas,45,0.0010443730918433302
+7542,Dinamiteros y pegadores,39,9.051233462642194e-4
+7535,"Apelambradores, pellejeros y curtidores",14,3.2491607301792495e-4

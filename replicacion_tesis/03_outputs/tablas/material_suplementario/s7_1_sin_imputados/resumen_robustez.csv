@@ -1,0 +1,9 @@
+especificacion,grupo,cantidad,tipo,media,q025,q975
+Sin destinos imputados (N = 932),Muestra,β destino,Lazos cercanos,-0.175216760875,-0.20087627275,-0.14953356475000001
+Sin destinos imputados (N = 932),Muestra,β origen,Lazos cercanos,-0.1214052404005,-0.14331589825,-0.10023831925
+Sin destinos imputados (N = 932),Muestra,β destino − β origen,Lazos cercanos,-0.0538115204745,-0.089795022,-0.017557947499999973
+Sin destinos imputados (N = 932),Muestra,ω_prop promedio,Lazos cercanos,0.22850820038857467,0.07687774181335141,0.288266287111532
+Sin destinos imputados (N = 932),Muestra,β destino,Conocidos,-0.0935319208565,-0.11831187975,-0.06965324017499998
+Sin destinos imputados (N = 932),Muestra,β origen,Conocidos,-0.08135009794325,-0.100844796,-0.0613946318
+Sin destinos imputados (N = 932),Muestra,β destino − β origen,Conocidos,-0.01218182291325,-0.045064078725,0.021232816700000004
+Sin destinos imputados (N = 932),Muestra,ω_prop promedio,Conocidos,0.10959020428813881,0.005204877844117323,0.16460561398526477

@@ -1,0 +1,89 @@
+especificacion,grupo,cantidad,tipo,media,q025,q975
+Modelo oficial (completo),Oficial,β destino,Lazos cercanos,-0.186421841885,-0.20760823075,-0.1655286655
+Modelo oficial (completo),Oficial,β origen,Lazos cercanos,-0.1322256445565,-0.1520173265,-0.11242268525
+Modelo oficial (completo),Oficial,β destino − β origen,Lazos cercanos,-0.0541961973285,-0.086756963,-0.021702008999999987
+Modelo oficial (completo),Oficial,ω_prop promedio,Lazos cercanos,0.22553934203495524,0.0770357507738781,0.2841580689155955
+Modelo oficial (completo),Oficial,β destino,Conocidos,-0.09502348378975,-0.115058195,-0.07471151425
+Modelo oficial (completo),Oficial,β origen,Conocidos,-0.08413950894375,-0.10172132549999999,-0.065970123075
+Modelo oficial (completo),Oficial,β destino − β origen,Conocidos,-0.010883974846,-0.042327462325,0.019432232924999997
+Modelo oficial (completo),Oficial,ω_prop promedio,Conocidos,0.10135996249018113,0.01002554010172847,0.15575097801060844
+Sin destinos imputados (N = 932),Muestra,β destino,Lazos cercanos,-0.175216760875,-0.20087627275,-0.14953356475
+Sin destinos imputados (N = 932),Muestra,β origen,Lazos cercanos,-0.1214052404005,-0.14331589825,-0.10023831925
+Sin destinos imputados (N = 932),Muestra,β destino − β origen,Lazos cercanos,-0.0538115204745,-0.089795022,-0.01755794749999997
+Sin destinos imputados (N = 932),Muestra,ω_prop promedio,Lazos cercanos,0.22850820038857467,0.07687774181335141,0.288266287111532
+Sin destinos imputados (N = 932),Muestra,β destino,Conocidos,-0.0935319208565,-0.11831187975,-0.06965324017499998
+Sin destinos imputados (N = 932),Muestra,β origen,Conocidos,-0.08135009794325,-0.100844796,-0.0613946318
+Sin destinos imputados (N = 932),Muestra,β destino − β origen,Conocidos,-0.01218182291325,-0.045064078725,0.0212328167
+Sin destinos imputados (N = 932),Muestra,ω_prop promedio,Conocidos,0.1095902042881388,0.00520487784411732,0.16460561398526477
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Lazos cercanos,-0.1765653576675,-0.197944063,-0.154113881
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Lazos cercanos,-0.1337459146775,-0.15353683675,-0.114011848
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Lazos cercanos,-0.04281944299,-0.07548026949999999,-0.00957161375
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Lazos cercanos,0.21215224032657037,0.05290294720055202,0.27155113080816307
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Lazos cercanos,-0.1808744888375,-0.20274219975,-0.15856348425
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Lazos cercanos,-0.1369689895575,-0.1570139755,-0.11723971075
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Lazos cercanos,-0.04390549928,-0.0768102095,-0.01043364724999998
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Lazos cercanos,0.2105774521393023,0.05488500518979824,0.2718141735113736
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Lazos cercanos,-0.19244486004,-0.21399804575,-0.16984752675
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Lazos cercanos,-0.137406863915,-0.15717436825,-0.11821320625
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Lazos cercanos,-0.055037996125,-0.08750412825000001,-0.02186763799999997
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Lazos cercanos,0.2326685858807383,0.07199230180323364,0.2921789634588164
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Lazos cercanos,-0.16226061797,-0.19005958125,-0.13339170225
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Lazos cercanos,-0.11299244355475,-0.13860692749999998,-0.0872970842
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Lazos cercanos,-0.04926817441525,-0.09080895784999998,-0.00898583649999999
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Lazos cercanos,0.14200430048780455,-0.08283972533587176,0.2226363551876887
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Conocidos,-0.09231426983075,-0.1135750365,-0.071391286425
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Conocidos,-0.08948258540125,-0.1078372095,-0.07062185102499999
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Conocidos,-0.0028316844295,-0.0348623442,0.029179386925
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Conocidos,0.09510027986832252,5.3805893275539655e-5,0.14935093525070262
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Conocidos,-0.0933281466705,-0.1144633235,-0.07266292045
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Conocidos,-0.079015427353,-0.09724425135,-0.06064723405
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Conocidos,-0.0143127193175,-0.04598894792499999,0.016224399975
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Conocidos,0.09608112943886048,-5.437241850271897e-4,0.1518282151252048
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Conocidos,-0.100643407778,-0.121551303,-0.080078049175
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Conocidos,-0.0850382329215,-0.102708457,-0.0668301872
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Conocidos,-0.0156051748565,-0.046399850175,0.01391587430000001
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Conocidos,0.10637290459408284,0.01068974093506801,0.16227256833758902
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Conocidos,-0.08506100748325,-0.11249352625,-0.05546642025
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Conocidos,-0.07703530541725,-0.102525507,-0.05099071614999999
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Conocidos,-0.008025702066,-0.051286212525,0.03589712367500001
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Conocidos,0.06598143084975769,-0.03891211389815373,0.1302553225111387
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β destino,Lazos cercanos,-0.1950689408975,-0.21848747625,-0.17240313225
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β origen,Lazos cercanos,-0.135226914375,-0.15516664175000003,-0.11612640275
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β destino − β origen,Lazos cercanos,-0.0598420265225,-0.09440516699999998,-0.025360982
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,ω_prop promedio,Lazos cercanos,0.23807853826176936,0.12344654191480448,0.2946496760020154
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β destino,Conocidos,-0.0925399143585,-0.114273841,-0.070576086325
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β origen,Conocidos,-0.089696739259,-0.1079632065,-0.071682175375
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,β destino − β origen,Conocidos,-0.00284317509949999,-0.0353035563,0.02956798827500001
+"Sin electricistas, mecánicos y contadores",Sensibilidad: exclusión de ocupaciones de servicio de uso cotidiano,ω_prop promedio,Conocidos,0.11322817956041728,0.01479393443604094,0.16734678592200494
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β destino,Lazos cercanos,-0.187178966065,-0.20827329575,-0.16664661475
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β origen,Lazos cercanos,-0.132337866136,-0.151692897,-0.11355168925
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β destino − β origen,Lazos cercanos,-0.054841099929,-0.08656417175000002,-0.02298340374999999
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,ω_prop promedio,Lazos cercanos,0.2341846570944829,-0.10030551204892156,0.2937633586655066
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β destino,Conocidos,-0.09507553693075,-0.11560770225,-0.07380334517499999
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β origen,Conocidos,-0.08426002553275,-0.10250626725,-0.06647820857499999
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,β destino − β origen,Conocidos,-0.010815511398,-0.04130399224999999,0.02028701712500001
+"Prior de Zheng: 1/ω ~ U(0, 1)",Priors,ω_prop promedio,Conocidos,0.10493199926468934,0.012399838914902,0.15753475770374362
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β destino,Lazos cercanos,-0.18654727822,-0.20817064425,-0.16492995549999998
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β origen,Lazos cercanos,-0.13159935945075,-0.15066227850000002,-0.112759162
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β destino − β origen,Lazos cercanos,-0.05494791876925,-0.08730761774999998,-0.02361406025000001
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,ω_prop promedio,Lazos cercanos,0.2237180631630172,0.06289137549750216,0.2820126846662142
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β destino,Lazos cercanos,-0.1865194036375,-0.20796952475,-0.16500911024999998
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β origen,Lazos cercanos,-0.13214410766125,-0.15135536000000002,-0.11339724825
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β destino − β origen,Lazos cercanos,-0.05437529597625,-0.0874388465,-0.02119725975000001
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,ω_prop promedio,Lazos cercanos,0.22395888741844092,0.07771873162627141,0.2822451047171677
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β destino,Conocidos,-0.09502427544475,-0.11699507875,-0.07412383627500001
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β origen,Conocidos,-0.0840154489935,-0.10204364700000002,-0.06537119327499999
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β destino − β origen,Conocidos,-0.01100882645125,-0.0427429882,0.02085774952500002
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,ω_prop promedio,Conocidos,0.1020587397771988,0.00826638407466221,0.15315571720707882
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β destino,Conocidos,-0.095379410259,-0.116241608,-0.074913124625
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β origen,Conocidos,-0.084536092532,-0.10268016025,-0.06613036334999998
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β destino − β origen,Conocidos,-0.010843317727,-0.04145372295,0.02051018915000001
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,ω_prop promedio,Conocidos,0.10176186819880144,0.00857152355247354,0.1527502028397337
+Similitud SAOM (β en escala de 10 puntos),Métrica,β destino,Lazos cercanos,-0.18659879084810127,-0.20774581392405064,-0.1660309993670886
+Similitud SAOM (β en escala de 10 puntos),Métrica,β origen,Lazos cercanos,-0.13216543972911393,-0.1511520262658228,-0.11316764496835444
+Similitud SAOM (β en escala de 10 puntos),Métrica,β destino − β origen,Lazos cercanos,-0.05443335111898734,-0.08616962664556964,-0.02280292816455695
+Similitud SAOM (β en escala de 10 puntos),Métrica,ω_prop promedio,Lazos cercanos,0.22424364267096056,0.07112016617158906,0.2822970214854132
+Similitud SAOM (β en escala de 10 puntos),Métrica,β destino,Conocidos,-0.09552316322626583,-0.11596655139240508,-0.07453744939873418
+Similitud SAOM (β en escala de 10 puntos),Métrica,β origen,Conocidos,-0.08425948229303798,-0.10238914420886076,-0.06600802313291139
+Similitud SAOM (β en escala de 10 puntos),Métrica,β destino − β origen,Conocidos,-0.01126368093322784,-0.04158422835443039,0.01936182006329115
+Similitud SAOM (β en escala de 10 puntos),Métrica,ω_prop promedio,Conocidos,0.10131495704225324,0.00996857528263115,0.15319137663358376

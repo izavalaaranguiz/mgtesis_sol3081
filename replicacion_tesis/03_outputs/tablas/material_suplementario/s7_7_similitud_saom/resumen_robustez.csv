@@ -1,0 +1,9 @@
+especificacion,grupo,cantidad,tipo,media,q025,q975
+Similitud SAOM (β en escala de 10 puntos),Métrica,β destino,Lazos cercanos,-0.18659879084810127,-0.20774581392405064,-0.1660309993670886
+Similitud SAOM (β en escala de 10 puntos),Métrica,β origen,Lazos cercanos,-0.13216543972911393,-0.1511520262658228,-0.11316764496835444
+Similitud SAOM (β en escala de 10 puntos),Métrica,β destino − β origen,Lazos cercanos,-0.054433351118987346,-0.08616962664556964,-0.022802928164556955
+Similitud SAOM (β en escala de 10 puntos),Métrica,ω_prop promedio,Lazos cercanos,0.22424364267096056,0.07112016617158906,0.2822970214854132
+Similitud SAOM (β en escala de 10 puntos),Métrica,β destino,Conocidos,-0.09552316322626583,-0.11596655139240508,-0.07453744939873418
+Similitud SAOM (β en escala de 10 puntos),Métrica,β origen,Conocidos,-0.08425948229303798,-0.10238914420886076,-0.06600802313291139
+Similitud SAOM (β en escala de 10 puntos),Métrica,β destino − β origen,Conocidos,-0.011263680933227849,-0.04158422835443039,0.01936182006329115
+Similitud SAOM (β en escala de 10 puntos),Métrica,ω_prop promedio,Conocidos,0.10131495704225323,0.009968575282631158,0.15319137663358376

@@ -1,0 +1,17 @@
+especificacion,grupo,cantidad,tipo,media,q025,q975
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β destino,Lazos cercanos,-0.18654727822,-0.20817064424999998,-0.16492995549999998
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β origen,Lazos cercanos,-0.13159935945075,-0.15066227850000002,-0.112759162
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β destino − β origen,Lazos cercanos,-0.05494791876925,-0.08730761774999998,-0.023614060250000013
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,ω_prop promedio,Lazos cercanos,0.2237180631630172,0.06289137549750216,0.2820126846662142
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β destino,Lazos cercanos,-0.1865194036375,-0.20796952475000002,-0.16500911024999998
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β origen,Lazos cercanos,-0.13214410766125,-0.15135536000000002,-0.11339724825
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β destino − β origen,Lazos cercanos,-0.05437529597625,-0.0874388465,-0.021197259750000016
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,ω_prop promedio,Lazos cercanos,0.22395888741844092,0.07771873162627141,0.2822451047171677
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β destino,Conocidos,-0.09502427544475,-0.11699507875,-0.07412383627500001
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β origen,Conocidos,-0.0840154489935,-0.10204364700000002,-0.06537119327499999
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,β destino − β origen,Conocidos,-0.01100882645125,-0.042742988200000005,0.02085774952500002
+"Priors más estrechos: π ~ N(0, 1), σ_α ~ N⁺(0, 1), β ~ N(0; 0,5)",Priors,ω_prop promedio,Conocidos,0.10205873977719879,0.008266384074662216,0.15315571720707882
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β destino,Conocidos,-0.095379410259,-0.116241608,-0.074913124625
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β origen,Conocidos,-0.084536092532,-0.10268016025,-0.06613036334999998
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,β destino − β origen,Conocidos,-0.010843317727,-0.04145372295,0.020510189150000017
+"Priors más anchos: π ~ N(0, 5), σ_α ~ N⁺(0, 5), β ~ N(0; 2,5)",Priors,ω_prop promedio,Conocidos,0.10176186819880144,0.00857152355247354,0.1527502028397337

@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Sensibilidad: similitud de los SAOM en lugar de la distancia absoluta}
+\label{tab:S7_similitud}
+\begin{adjustbox}{max width=\linewidth}
+\begin{threeparttable}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Cantidad} & \textbf{Similitud (escala propia)} & \textbf{Similitud, por 10 pts de distancia} & \textbf{Oficial (distancia / 10)} \\
+\midrule
+\multicolumn{4}{l}{\textit{Lazos cercanos}} \\
+$\beta$ destino & 1,474 [1,312; 1,641] & $-$0,187 [$-$0,208; $-$0,166] & $-$0,186 [$-$0,208; $-$0,166] \\
+$\beta$ origen & 1,044 [0,894; 1,194] & $-$0,132 [$-$0,151; $-$0,113] & $-$0,132 [$-$0,152; $-$0,112] \\
+$\beta_d-\beta_o$ & -- & $-$0,054 [$-$0,086; $-$0,023] & $-$0,054 [$-$0,087; $-$0,022] \\
+$\omega^{\text{prop}}$ promedio & -- & 0,224 & 0,226 \\
+$\Delta\omega^{\text{prop}}$ destino & -- & 0,034 & 0,035 \\
+$\Delta\omega^{\text{prop}}$ origen & -- & 0,014 & 0,015 \\
+\addlinespace
+\multicolumn{4}{l}{\textit{Conocidos}} \\
+$\beta$ destino & 0,755 [0,589; 0,916] & $-$0,096 [$-$0,116; $-$0,075] & $-$0,095 [$-$0,115; $-$0,075] \\
+$\beta$ origen & 0,666 [0,521; 0,809] & $-$0,084 [$-$0,102; $-$0,066] & $-$0,084 [$-$0,102; $-$0,066] \\
+$\beta_d-\beta_o$ & -- & $-$0,011 [$-$0,042; 0,019] & $-$0,011 [$-$0,042; 0,019] \\
+$\omega^{\text{prop}}$ promedio & -- & 0,101 & 0,101 \\
+$\Delta\omega^{\text{prop}}$ destino & -- & 0,004 & 0,004 \\
+$\Delta\omega^{\text{prop}}$ origen & -- & 0,006 & 0,006 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item \textit{Nota:} Similitud $=1-|\text{ISEI}_k-\text{ISEI}_{\text{ref}}|/R$, con $R=79$ (rango de la escala ISEI-08), centrada en su media y con el mismo $R$ para destino y origen; prior $\beta\sim N(0;\,7{,}9)$, equivalente al oficial. Segunda columna: $-(10/R)\,\beta_{\text{sim}}$, comparable con la tercera. Los $\Delta\omega^{\text{prop}}$ usan los modelos oficiales sin destino y sin origen, que no dependen de la métrica. Medias posteriores e IC al 95\%.
+\end{tablenotes}
+\end{threeparttable}
+\end{adjustbox}
+\end{table}

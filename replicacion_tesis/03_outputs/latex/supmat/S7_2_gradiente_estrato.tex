@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Coeficientes de distancia por estrato de estatus de la ocupación}
+\label{tab:S7_gradiente}
+\begin{adjustbox}{max width=\linewidth}
+\begin{threeparttable}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{\textbf{Lazos cercanos}} & \multicolumn{2}{c}{\textbf{Conocidos}} \\\cmidrule(lr){2-3}\cmidrule(lr){4-5} \textbf{Estrato de la ocupación} & Destino & Origen & Destino & Origen \\
+\midrule
+\multicolumn{5}{l}{\textit{Gradiente común (modelo oficial)}} \\
+Todas & $-$0,186 [$-$0,208; $-$0,166] & $-$0,132 [$-$0,152; $-$0,112] & $-$0,095 [$-$0,115; $-$0,075] & $-$0,084 [$-$0,102; $-$0,066] \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Gradiente por estrato: Corte 7/9/11}} \\
+Alto & $-$0,224 [$-$0,265; $-$0,182] & $-$0,156 [$-$0,190; $-$0,121] & $-$0,161 [$-$0,205; $-$0,117] & $-$0,096 [$-$0,132; $-$0,062] \\
+Medio & $-$0,143 [$-$0,184; $-$0,104] & $-$0,058 [$-$0,099; $-$0,015] & $-$0,049 [$-$0,088; $-$0,010] & $-$0,067 [$-$0,108; $-$0,027] \\
+Bajo & $-$0,184 [$-$0,221; $-$0,147] & $-$0,143 [$-$0,179; $-$0,105] & $-$0,074 [$-$0,111; $-$0,037] & $-$0,076 [$-$0,109; $-$0,042] \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Gradiente por estrato: Terciles 9/9/9}} \\
+Alto & $-$0,229 [$-$0,267; $-$0,189] & $-$0,137 [$-$0,170; $-$0,104] & $-$0,131 [$-$0,171; $-$0,092] & $-$0,093 [$-$0,127; $-$0,061] \\
+Medio & $-$0,142 [$-$0,184; $-$0,101] & $-$0,114 [$-$0,158; $-$0,069] & $-$0,069 [$-$0,110; $-$0,027] & $-$0,063 [$-$0,108; $-$0,019] \\
+Bajo & $-$0,174 [$-$0,215; $-$0,132] & $-$0,132 [$-$0,172; $-$0,093] & $-$0,074 [$-$0,114; $-$0,036] & $-$0,080 [$-$0,116; $-$0,046] \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item \textit{Nota:} Modelo completo con seis pendientes: la distancia al destino y al origen tiene un coeficiente distinto según el estrato de la ocupación de contacto. Medias posteriores e IC al 95\%, por cada 10 puntos ISEI.
+\end{tablenotes}
+\end{threeparttable}
+\end{adjustbox}
+\end{table}

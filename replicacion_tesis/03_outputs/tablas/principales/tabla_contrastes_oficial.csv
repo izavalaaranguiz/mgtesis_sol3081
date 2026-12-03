@@ -1,0 +1,5 @@
+hipotesis,contraste,tipo,referencia,modelo,dif_media,q025,q975,prob_x_mas_empinado
+H3a,beta_destino - beta_origen,f_ij,destino vs origen,completo,-0.0541961973285,-0.086756963,-0.021702008999999987,0.99975
+H3a,beta_destino - beta_origen,w_ij,destino vs origen,completo,-0.010883974846,-0.042327462325,0.019432232924999997,0.76375
+H4a,beta_f - beta_w,f vs w,destino,completo,-0.09139835809525,-0.1213761227,-0.0627760417,1
+H4a,beta_f - beta_w,f vs w,origen,completo,-0.04808613561275,-0.07513234035,-0.020810782224999994,0.99975

@@ -1,0 +1,250 @@
+CIFRAS CLAVE DE LA TESIS
+Generado: 2026-12-02 20:36:52.412037
+
+== Coeficientes de distancia (modelo completo, por 10 puntos ISEI) ==
+Cercanos, destino: beta = -0,186 [-0,208; -0,166]; -17,0% por 10 pts; -42,8% a 30 pts
+Cercanos, origen: beta = -0,132 [-0,152; -0,112]; -12,4% por 10 pts; -32,7% a 30 pts
+Conocidos, destino: beta = -0,095 [-0,115; -0,075]; -9,1% por 10 pts; -24,8% a 30 pts
+Conocidos, origen: beta = -0,084 [-0,102; -0,066]; -8,1% por 10 pts; -22,3% a 30 pts
+
+== Contrastes (modelo completo) ==
+beta_destino - beta_origen | f_ij | destino vs origen: diferencia = -0,054 [-0,087; -0,022]; P = 1,000
+beta_destino - beta_origen | w_ij | destino vs origen: diferencia = -0,011 [-0,042; 0,019]; P = 0,764
+beta_f - beta_w | f vs w | destino: diferencia = -0,091 [-0,121; -0,063]; P = 1,000
+beta_f - beta_w | f vs w | origen: diferencia = -0,048 [-0,075; -0,021]; P = 1,000
+
+== Gradiente bruto (sin la otra ancla) vs neto (modelo completo) ==
+Cercanos, origen: bruto = -0,176; neto = -0,132; conserva el 75%
+Cercanos, destino: bruto = -0,227; neto = -0,186; conserva el 82%
+Conocidos, origen: bruto = -0,106; neto = -0,084; conserva el 79%
+Conocidos, destino: bruto = -0,122; neto = -0,095; conserva el 78%
+
+== Sobredispersión y omega_prop por estrato (Tabla 2) ==
+Cercanos, Alto: omega = 2,44 (mediana 2,42); omega' = 1,85; omega_prop = 0,430
+Cercanos, Medio: omega = 1,85 (mediana 1,71); omega' = 1,70; omega_prop = 0,182
+Cercanos, Bajo: omega = 2,05 (mediana 1,83); omega' = 1,91; omega_prop = 0,131
+Conocidos, Alto: omega = 3,49 (mediana 3,21); omega' = 2,93; omega_prop = 0,239
+Conocidos, Medio: omega = 2,75 (mediana 2,77); omega' = 2,60; omega_prop = 0,079
+Conocidos, Bajo: omega = 2,77 (mediana 2,31); omega' = 2,70; omega_prop = 0,033
+Cercanos: omega_prop promedio de las 27 = 0,226; correlación omega_prop-ISEI = 0,71; mayor: Ingenieros/as civiles/industriales (0,650); menor: Trabajadores/as agrícolas (0,035)
+Conocidos: omega_prop promedio de las 27 = 0,101; correlación omega_prop-ISEI = 0,78; mayor: Arquitectos/as (0,348); menor: Auxiliares/aseadores de oficina (-0,028)
+omega_prop mayor en cercanos que en conocidos en 27 de 27 ocupaciones; correlación entre ambos = 0,81
+
+== Aporte único promedio de cada bloque (Figura 4) ==
+Cercanos, Destino (ISEI propio): Delta = 0,035 [-0,074; 0,144]; P(>0) = 0,76
+Cercanos, Origen (ISEI sost. 15): Delta = 0,015 [-0,086; 0,125]; P(>0) = 0,61
+Cercanos, Distancias (ambas): Delta = 0,065 [-0,043; 0,178]; P(>0) = 0,90
+Cercanos, Sociodemográfico (5): Delta = 0,064 [-0,039; 0,175]; P(>0) = 0,89
+Cercanos, Escolaridad: Delta = 0,031 [-0,072; 0,144]; P(>0) = 0,73
+Cercanos, Sexo (mujer): Delta = 0,022 [-0,078; 0,129]; P(>0) = 0,67
+Cercanos, Territorial: Delta = 0,015 [-0,087; 0,119]; P(>0) = 0,63
+Conocidos, Destino (ISEI propio): Delta = 0,004 [-0,071; 0,078]; P(>0) = 0,54
+Conocidos, Origen (ISEI sost. 15): Delta = 0,006 [-0,068; 0,082]; P(>0) = 0,57
+Conocidos, Distancias (ambas): Delta = 0,012 [-0,062; 0,089]; P(>0) = 0,62
+Conocidos, Sociodemográfico (5): Delta = 0,044 [-0,029; 0,119]; P(>0) = 0,89
+Conocidos, Escolaridad: Delta = 0,024 [-0,048; 0,101]; P(>0) = 0,74
+Conocidos, Sexo (mujer): Delta = 0,014 [-0,060; 0,085]; P(>0) = 0,64
+Conocidos, Territorial: Delta = -0,001 [-0,072; 0,074]; P(>0) = 0,49
+
+== Comparación de modelos (LOO-CV) ==
+Cercanos, prevalencia: LOO-CV = 51.575; diferencia de elpd con el completo = -3.470 (EE 162)
+Cercanos, barrera: LOO-CV = 47.003; diferencia de elpd con el completo = -1.184 (EE 52)
+Cercanos, completo: LOO-CV = 44.634; diferencia de elpd con el completo = 0 (EE --)
+Conocidos, prevalencia: LOO-CV = 62.068; diferencia de elpd con el completo = -5.819 (EE 234)
+Conocidos, barrera: LOO-CV = 51.741; diferencia de elpd con el completo = -655 (EE 40)
+Conocidos, completo: LOO-CV = 50.430; diferencia de elpd con el completo = 0 (EE --)
+
+== Robustez: rango de beta y omega_prop entre especificaciones (Tabla 4) ==
+β destino, Lazos cercanos: entre -0,195 y -0,162
+β destino, Conocidos: entre -0,101 y -0,085
+β origen, Lazos cercanos: entre -0,137 y -0,113
+β origen, Conocidos: entre -0,090 y -0,077
+ω_prop promedio, Lazos cercanos: entre 0,142 y 0,238
+ω_prop promedio, Conocidos: entre 0,066 y 0,113
+
+== f² de Cohen (PASO 11) ==
+f² global = omega_prop / (1 - omega_prop); f² incremental = Delta / (1 - omega_prop). Umbrales: 0,02 / 0,15 / 0,35
+Cercanos | Todas | Todas las covariables: f² = 0,291 [0,083; 0,397] (mediano)
+Cercanos | Alto | Todas las covariables: f² = 0,755 [0,341; 1,131] (grande)
+Cercanos | Medio | Todas las covariables: f² = 0,223 [-0,152; 0,463] (mediano)
+Cercanos | Bajo | Todas las covariables: f² = 0,150 [-0,035; 0,304] (mediano)
+Cercanos | Todas | destino: f² = 0,045 [-0,083; 0,188] (pequeño)
+Cercanos | Alto | destino: f² = 0,093 [-0,150; 0,390] (pequeño)
+Cercanos | Medio | destino: f² = 0,034 [-0,200; 0,334] (pequeño)
+Cercanos | Bajo | destino: f² = 0,034 [-0,111; 0,207] (pequeño)
+Cercanos | Todas | origen: f² = 0,019 [-0,099; 0,163] (despreciable)
+Cercanos | Alto | origen: f² = 0,040 [-0,192; 0,336] (pequeño)
+Cercanos | Medio | origen: f² = 0,008 [-0,217; 0,325] (despreciable)
+Cercanos | Bajo | origen: f² = 0,019 [-0,124; 0,188] (despreciable)
+Cercanos | Todas | ambas: f² = 0,083 [-0,048; 0,231] (pequeño)
+Cercanos | Alto | ambas: f² = 0,192 [-0,072; 0,525] (mediano)
+Cercanos | Medio | ambas: f² = 0,048 [-0,189; 0,358] (pequeño)
+Cercanos | Bajo | ambas: f² = 0,065 [-0,075; 0,237] (pequeño)
+Cercanos | Todas | socio: f² = 0,082 [-0,046; 0,228] (pequeño)
+Cercanos | Alto | socio: f² = 0,123 [-0,122; 0,435] (pequeño)
+Cercanos | Medio | socio: f² = 0,107 [-0,136; 0,426] (pequeño)
+Cercanos | Bajo | socio: f² = 0,047 [-0,101; 0,219] (pequeño)
+Cercanos | Todas | escolaridad: f² = 0,040 [-0,083; 0,182] (pequeño)
+Cercanos | Alto | escolaridad: f² = 0,096 [-0,143; 0,403] (pequeño)
+Cercanos | Medio | escolaridad: f² = 0,044 [-0,188; 0,341] (pequeño)
+Cercanos | Bajo | escolaridad: f² = 0,013 [-0,135; 0,179] (despreciable)
+Conocidos | Todas | Todas las covariables: f² = 0,113 [0,010; 0,184] (pequeño)
+Conocidos | Alto | Todas las covariables: f² = 0,314 [0,074; 0,532] (mediano)
+Conocidos | Medio | Todas las covariables: f² = 0,085 [-0,061; 0,214] (pequeño)
+Conocidos | Bajo | Todas las covariables: f² = 0,034 [-0,094; 0,145] (pequeño)
+Conocidos | Todas | destino: f² = 0,005 [-0,074; 0,089] (despreciable)
+Conocidos | Alto | destino: f² = 0,017 [-0,151; 0,226] (despreciable)
+Conocidos | Medio | destino: f² = 0,004 [-0,124; 0,153] (despreciable)
+Conocidos | Bajo | destino: f² = -0,000 [-0,114; 0,125] (despreciable)
+Conocidos | Todas | origen: f² = 0,006 [-0,072; 0,092] (despreciable)
+Conocidos | Alto | origen: f² = 0,010 [-0,159; 0,219] (despreciable)
+Conocidos | Medio | origen: f² = 0,002 [-0,122; 0,143] (despreciable)
+Conocidos | Bajo | origen: f² = 0,008 [-0,104; 0,137] (despreciable)
+Conocidos | Todas | ambas: f² = 0,013 [-0,066; 0,101] (despreciable)
+Conocidos | Alto | ambas: f² = 0,037 [-0,137; 0,245] (pequeño)
+Conocidos | Medio | ambas: f² = 0,005 [-0,121; 0,151] (despreciable)
+Conocidos | Bajo | ambas: f² = 0,008 [-0,103; 0,141] (despreciable)
+Conocidos | Todas | socio: f² = 0,049 [-0,032; 0,136] (pequeño)
+Conocidos | Alto | socio: f² = 0,095 [-0,085; 0,315] (pequeño)
+Conocidos | Medio | socio: f² = 0,052 [-0,076; 0,199] (pequeño)
+Conocidos | Bajo | socio: f² = 0,024 [-0,092; 0,160] (pequeño)
+Conocidos | Todas | escolaridad: f² = 0,026 [-0,051; 0,114] (pequeño)
+Conocidos | Alto | escolaridad: f² = 0,076 [-0,108; 0,295] (pequeño)
+Conocidos | Medio | escolaridad: f² = 0,026 [-0,097; 0,171] (pequeño)
+Conocidos | Bajo | escolaridad: f² = 0,001 [-0,111; 0,131] (despreciable)
+Ocupaciones con f² global >= 0,35 (y su exceso residual omega'-1):
+  Cercanos, Ingenieros/as civiles/industriales: f² global = 1,858; f² destino = 0,235; f² origen = -0,048; omega'-1 = 0,32
+  Cercanos, Abogados/as: f² global = 1,278; f² destino = 0,435; f² origen = 0,012; omega'-1 = 0,62
+  Cercanos, Gerentes/as grandes empresas: f² global = 0,927; f² destino = 0,046; f² origen = 0,065; omega'-1 = 0,64
+  Cercanos, Arquitectos/as: f² global = 0,727; f² destino = 0,015; f² origen = 0,091; omega'-1 = 0,81
+  Cercanos, Médicos/as: f² global = 0,600; f² destino = 0,070; f² origen = 0,068; omega'-1 = 1,00
+  Cercanos, Enfermeros/as / TENS: f² global = 0,452; f² destino = 0,039; f² origen = 0,020; omega'-1 = 0,86
+  Cercanos, Educadores/as de párvulos: f² global = 0,449; f² destino = 0,068; f² origen = 0,004; omega'-1 = 0,54
+  Cercanos, Altos funcionarios de gobierno: f² global = 0,433; f² destino = -0,002; f² origen = 0,042; omega'-1 = 1,22
+  Conocidos, Arquitectos/as: f² global = 0,533; f² destino = 0,025; f² origen = 0,024; omega'-1 = 1,26
+  Conocidos, Abogados/as: f² global = 0,533; f² destino = 0,063; f² origen = 0,016; omega'-1 = 0,86
+  Conocidos, Ingenieros/as civiles/industriales: f² global = 0,406; f² destino = 0,015; f² origen = 0,044; omega'-1 = 1,79
+
+== Lo único y lo compartido (PASO 12) ==
+Delta(ambas distancias) = Delta(destino) + Delta(origen) + compartido
+Cercanos | Único destino: 0,035 [-0,074; 0,144]
+Cercanos | Único origen: 0,015 [-0,086; 0,125]
+Cercanos | Suma de los únicos: 0,050 [-0,134; 0,236]
+Cercanos | Ambas distancias (posición): 0,065 [-0,043; 0,178]
+Cercanos | Compartido origen-destino: 0,015 [-0,144; 0,168]
+Cercanos | Sociodemográficas (bloque): 0,064 [-0,039; 0,175]
+Cercanos | Escolaridad (único): 0,031 [-0,072; 0,144]
+Conocidos | Único destino: 0,004 [-0,071; 0,078]
+Conocidos | Único origen: 0,006 [-0,068; 0,082]
+Conocidos | Suma de los únicos: 0,010 [-0,119; 0,138]
+Conocidos | Ambas distancias (posición): 0,012 [-0,062; 0,089]
+Conocidos | Compartido origen-destino: 0,002 [-0,103; 0,109]
+Conocidos | Sociodemográficas (bloque): 0,044 [-0,029; 0,119]
+Conocidos | Escolaridad (único): 0,024 [-0,048; 0,101]
+Cercanos: la escolaridad es el 48% del aporte sociodemográfico promedio; lo compartido es el 23% del aporte de la posición
+Conocidos: la escolaridad es el 54% del aporte sociodemográfico promedio; lo compartido es el 16% del aporte de la posición
+Ocupaciones donde la escolaridad es al menos la mitad del aporte sociodemográfico (bloque >= 0,02):
+  Cercanos, Gerentes/as grandes empresas: bloque = 0,144; escolaridad = 0,140 (97%)
+  Cercanos, Secretarios/as: bloque = 0,142; escolaridad = 0,113 (80%)
+  Cercanos, Contadores/as: bloque = 0,124; escolaridad = 0,097 (78%)
+  Cercanos, Ingenieros/as civiles/industriales: bloque = 0,085; escolaridad = 0,081 (96%)
+  Cercanos, Altos funcionarios de gobierno: bloque = 0,080; escolaridad = 0,076 (96%)
+  Cercanos, Arquitectos/as: bloque = 0,068; escolaridad = 0,043 (63%)
+  Cercanos, Profesores/as universitarios: bloque = 0,058; escolaridad = 0,037 (65%)
+  Cercanos, Trabajadores/as agrícolas: bloque = 0,044; escolaridad = 0,037 (85%)
+  Cercanos, Vendedores/as ambulantes: bloque = 0,043; escolaridad = 0,033 (77%)
+  Cercanos, Auxiliares/aseadores de oficina: bloque = 0,022; escolaridad = 0,027 (124%)
+  Conocidos, Secretarios/as: bloque = 0,177; escolaridad = 0,169 (96%)
+  Conocidos, Arquitectos/as: bloque = 0,117; escolaridad = 0,113 (97%)
+  Conocidos, Gerentes/as grandes empresas: bloque = 0,089; escolaridad = 0,075 (85%)
+  Conocidos, Profesores/as universitarios: bloque = 0,080; escolaridad = 0,059 (73%)
+  Conocidos, Ingenieros/as civiles/industriales: bloque = 0,077; escolaridad = 0,060 (79%)
+  Conocidos, Abogados/as: bloque = 0,065; escolaridad = 0,055 (85%)
+  Conocidos, Contadores/as: bloque = 0,041; escolaridad = 0,042 (102%)
+  Conocidos, Vendedores/as ambulantes: bloque = 0,033; escolaridad = 0,028 (84%)
+  Conocidos, Comerciantes/dueños de locales: bloque = 0,028; escolaridad = 0,017 (60%)
+  Conocidos, Trabajadores/as agrícolas: bloque = 0,025; escolaridad = 0,014 (55%)
+  Conocidos, Profesores/as ed. media/básica: bloque = 0,022; escolaridad = 0,023 (106%)
+  Conocidos, Altos funcionarios de gobierno: bloque = 0,020; escolaridad = 0,019 (93%)
+Las 5 ocupaciones con mayor aporte de la posición (ambas distancias), por lazo:
+  Cercanos, Abogados/as: ambas = 0,265; destino = 0,191; origen = 0,005; compartido = 0,069
+  Cercanos, Médicos/as: ambas = 0,129; destino = 0,044; origen = 0,042; compartido = 0,043
+  Cercanos, Ingenieros/as civiles/industriales: ambas = 0,108; destino = 0,082; origen = -0,017; compartido = 0,043
+  Cercanos, Mecánicos/as de autos: ambas = 0,104; destino = 0,076; origen = 0,013; compartido = 0,015
+  Cercanos, Arquitectos/as: ambas = 0,102; destino = 0,008; origen = 0,053; compartido = 0,041
+  Conocidos, Abogados/as: ambas = 0,067; destino = 0,041; origen = 0,010; compartido = 0,015
+  Conocidos, Ingenieros/as civiles/industriales: ambas = 0,057; destino = 0,011; origen = 0,031; compartido = 0,015
+  Conocidos, Arquitectos/as: ambas = 0,049; destino = 0,016; origen = 0,016; compartido = 0,017
+  Conocidos, Enfermeros/as / TENS: ambas = 0,025; destino = 0,018; origen = -0,002; compartido = 0,009
+  Conocidos, Vendedores/as ambulantes: ambas = 0,022; destino = 0,006; origen = 0,019; compartido = -0,003
+
+== Heterogeneidad del gradiente (PASO 13, Figura 5) ==
+A | Lazos cercanos | Destino | Alto: beta = -0,217 [-0,262; -0,173]
+A | Lazos cercanos | Destino | Medio: beta = -0,191 [-0,230; -0,153]
+A | Lazos cercanos | Destino | Bajo: beta = -0,178 [-0,204; -0,152]
+A | Lazos cercanos | Destino | Común: beta = -0,186 [-0,208; -0,166]
+A | Lazos cercanos | Origen | Alto: beta = -0,104 [-0,146; -0,061]
+A | Lazos cercanos | Origen | Medio: beta = -0,086 [-0,133; -0,041]
+A | Lazos cercanos | Origen | Bajo: beta = -0,157 [-0,184; -0,129]
+A | Lazos cercanos | Origen | Común: beta = -0,132 [-0,152; -0,112]
+B | Lazos cercanos | Destino | Alto: beta = -0,224 [-0,265; -0,182]
+B | Lazos cercanos | Destino | Medio: beta = -0,143 [-0,184; -0,104]
+B | Lazos cercanos | Destino | Bajo: beta = -0,184 [-0,221; -0,147]
+B | Lazos cercanos | Destino | Común: beta = -0,186 [-0,208; -0,166]
+B | Lazos cercanos | Origen | Alto: beta = -0,156 [-0,190; -0,121]
+B | Lazos cercanos | Origen | Medio: beta = -0,058 [-0,099; -0,015]
+B | Lazos cercanos | Origen | Bajo: beta = -0,143 [-0,179; -0,105]
+B | Lazos cercanos | Origen | Común: beta = -0,132 [-0,152; -0,112]
+A | Conocidos | Destino | Alto: beta = -0,108 [-0,151; -0,065]
+A | Conocidos | Destino | Medio: beta = -0,070 [-0,111; -0,029]
+A | Conocidos | Destino | Bajo: beta = -0,103 [-0,129; -0,078]
+A | Conocidos | Destino | Común: beta = -0,095 [-0,115; -0,075]
+A | Conocidos | Origen | Alto: beta = -0,034 [-0,076; 0,010]
+A | Conocidos | Origen | Medio: beta = -0,130 [-0,177; -0,081]
+A | Conocidos | Origen | Bajo: beta = -0,102 [-0,128; -0,076]
+A | Conocidos | Origen | Común: beta = -0,084 [-0,102; -0,066]
+B | Conocidos | Destino | Alto: beta = -0,161 [-0,205; -0,117]
+B | Conocidos | Destino | Medio: beta = -0,049 [-0,088; -0,010]
+B | Conocidos | Destino | Bajo: beta = -0,074 [-0,111; -0,037]
+B | Conocidos | Destino | Común: beta = -0,095 [-0,115; -0,075]
+B | Conocidos | Origen | Alto: beta = -0,096 [-0,132; -0,062]
+B | Conocidos | Origen | Medio: beta = -0,067 [-0,108; -0,027]
+B | Conocidos | Origen | Bajo: beta = -0,076 [-0,109; -0,042]
+B | Conocidos | Origen | Común: beta = -0,084 [-0,102; -0,066]
+Contrastes (draw a draw, dentro de cada ajuste):
+A | Cercanos | destino | Alto - Medio: -0,026 [-0,086; 0,030]; P(<0) = 0,81
+A | Cercanos | destino | Alto - Bajo: -0,039 [-0,091; 0,010]; P(<0) = 0,94
+A | Cercanos | destino | Medio - Bajo: -0,013 [-0,058; 0,032]; P(<0) = 0,72
+A | Cercanos | origen | Alto - Medio: -0,017 [-0,082; 0,048]; P(<0) = 0,71
+A | Cercanos | origen | Alto - Bajo: 0,053 [-0,003; 0,108]; P(<0) = 0,03
+A | Cercanos | origen | Medio - Bajo: 0,070 [0,017; 0,123]; P(<0) = 0,00
+A | Cercanos | destino - origen | Alto: -0,114 [-0,191; -0,039]; P(<0) = 1,00
+A | Cercanos | destino - origen | Medio: -0,105 [-0,179; -0,032]; P(<0) = 1,00
+A | Cercanos | destino - origen | Bajo: -0,021 [-0,065; 0,023]; P(<0) = 0,83
+B | Cercanos | destino | Alto - Medio: -0,081 [-0,140; -0,024]; P(<0) = 1,00
+B | Cercanos | destino | Alto - Bajo: -0,040 [-0,102; 0,020]; P(<0) = 0,90
+B | Cercanos | destino | Medio - Bajo: 0,041 [-0,016; 0,096]; P(<0) = 0,08
+B | Cercanos | origen | Alto - Medio: -0,098 [-0,150; -0,046]; P(<0) = 1,00
+B | Cercanos | origen | Alto - Bajo: -0,013 [-0,069; 0,042]; P(<0) = 0,68
+B | Cercanos | origen | Medio - Bajo: 0,085 [0,029; 0,142]; P(<0) = 0,00
+B | Cercanos | destino - origen | Alto: -0,068 [-0,130; -0,006]; P(<0) = 0,98
+B | Cercanos | destino - origen | Medio: -0,085 [-0,146; -0,023]; P(<0) = 1,00
+B | Cercanos | destino - origen | Bajo: -0,041 [-0,101; 0,018]; P(<0) = 0,92
+A | Conocidos | destino | Alto - Medio: -0,038 [-0,095; 0,019]; P(<0) = 0,90
+A | Conocidos | destino | Alto - Bajo: -0,005 [-0,053; 0,041]; P(<0) = 0,58
+A | Conocidos | destino | Medio - Bajo: 0,033 [-0,012; 0,077]; P(<0) = 0,07
+A | Conocidos | origen | Alto - Medio: 0,096 [0,029; 0,159]; P(<0) = 0,00
+A | Conocidos | origen | Alto - Bajo: 0,068 [0,011; 0,123]; P(<0) = 0,01
+A | Conocidos | origen | Medio - Bajo: -0,029 [-0,080; 0,023]; P(<0) = 0,86
+A | Conocidos | destino - origen | Alto: -0,074 [-0,152; 0,001]; P(<0) = 0,97
+A | Conocidos | destino - origen | Medio: 0,060 [-0,017; 0,134]; P(<0) = 0,06
+A | Conocidos | destino - origen | Bajo: -0,001 [-0,042; 0,040]; P(<0) = 0,53
+B | Conocidos | destino | Alto - Medio: -0,112 [-0,170; -0,055]; P(<0) = 1,00
+B | Conocidos | destino | Alto - Bajo: -0,087 [-0,152; -0,023]; P(<0) = 1,00
+B | Conocidos | destino | Medio - Bajo: 0,025 [-0,027; 0,078]; P(<0) = 0,17
+B | Conocidos | origen | Alto - Medio: -0,029 [-0,080; 0,021]; P(<0) = 0,87
+B | Conocidos | origen | Alto - Bajo: -0,020 [-0,076; 0,034]; P(<0) = 0,77
+B | Conocidos | origen | Medio - Bajo: 0,009 [-0,046; 0,066]; P(<0) = 0,36
+B | Conocidos | destino - origen | Alto: -0,065 [-0,127; -0,002]; P(<0) = 0,98
+B | Conocidos | destino - origen | Medio: 0,018 [-0,043; 0,079]; P(<0) = 0,28
+B | Conocidos | destino - origen | Bajo: 0,002 [-0,056; 0,058]; P(<0) = 0,48

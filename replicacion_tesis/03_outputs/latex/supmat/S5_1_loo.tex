@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Comparación de modelos mediante validación cruzada \textit{leave-one-out}}
+\label{tab:S5_loo}
+\begin{adjustbox}{max width=\linewidth}
+\begin{threeparttable}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Modelo} & \textbf{LOO-CV (EE)} & \textbf{$p_{\text{loo}}$} & \textbf{$\Delta$elpd vs. completo (EE)} & \textbf{\% $\hat{k}>0{,}7$} \\
+\midrule
+\multicolumn{5}{l}{\textit{Lazos cercanos}} \\
+Prevalencia de grupo (Poisson) & 51.575,1 (583,3) & 1.637,2 & $-$3.470,4 (161,6) & 0,2 \\
+Efectos de barrera & 47.003,1 (396,8) & 886,5 & $-$1.184,3 (52,2) & 0,0 \\
+Covariate Model (completo) & 44.634,4 (383,3) & 1.032,3 & 0 & 0,0 \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Conocidos}} \\
+Prevalencia de grupo (Poisson) & 62.067,7 (752,0) & 2.264,2 & $-$5.818,8 (233,6) & 0,4 \\
+Efectos de barrera & 51.740,6 (433,5) & 944,9 & $-$655,3 (40,0) & 0,0 \\
+Covariate Model (completo) & 50.430,0 (429,9) & 1.042,0 & 0 & 0,0 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item \textit{Nota:} LOO-CV $=-2\,\widehat{\text{elpd}}_{\text{loo}}$ (menor es mejor), como en \textcite{baum2025}. La unidad que se deja fuera es la celda ego--ocupación. $p_{\text{loo}}$: número efectivo de parámetros. $\Delta$elpd: diferencia de densidad predictiva respecto del modelo completo (negativa = peor ajuste). Se usan 1000 draws posteriores equiespaciados por modelo. Última columna: porcentaje de celdas con parámetro $\hat{k}$ de Pareto mayor que 0,7, donde la aproximación PSIS es poco confiable \parencite{ward2026}.
+\end{tablenotes}
+\end{threeparttable}
+\end{adjustbox}
+\end{table}

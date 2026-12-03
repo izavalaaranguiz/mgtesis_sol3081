@@ -1,0 +1,33 @@
+especificacion,grupo,cantidad,tipo,media,q025,q975
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Lazos cercanos,-0.1765653576675,-0.197944063,-0.154113881
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Lazos cercanos,-0.1337459146775,-0.15353683675,-0.114011848
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Lazos cercanos,-0.04281944299,-0.07548026949999999,-0.009571613750000006
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Lazos cercanos,0.21215224032657037,0.05290294720055202,0.27155113080816307
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Lazos cercanos,-0.1808744888375,-0.20274219975,-0.15856348425
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Lazos cercanos,-0.1369689895575,-0.1570139755,-0.11723971075
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Lazos cercanos,-0.04390549928,-0.0768102095,-0.010433647249999983
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Lazos cercanos,0.2105774521393023,0.05488500518979824,0.2718141735113736
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Lazos cercanos,-0.19244486004,-0.21399804575,-0.16984752675
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Lazos cercanos,-0.137406863915,-0.15717436825,-0.11821320625
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Lazos cercanos,-0.055037996125,-0.08750412825000001,-0.02186763799999997
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Lazos cercanos,0.2326685858807383,0.07199230180323364,0.2921789634588164
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Lazos cercanos,-0.16226061797,-0.19005958125,-0.13339170225
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Lazos cercanos,-0.11299244355475,-0.13860692749999998,-0.0872970842
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Lazos cercanos,-0.04926817441525,-0.09080895784999998,-0.008985836499999995
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Lazos cercanos,0.14200430048780457,-0.08283972533587176,0.2226363551876887
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Conocidos,-0.09231426983075,-0.1135750365,-0.071391286425
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Conocidos,-0.08948258540125,-0.10783720949999999,-0.07062185102499999
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Conocidos,-0.0028316844295,-0.0348623442,0.029179386925000002
+Sin abogados/as,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Conocidos,0.09510027986832252,5.3805893275539655e-5,0.14935093525070262
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Conocidos,-0.0933281466705,-0.11446332349999999,-0.07266292045
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Conocidos,-0.079015427353,-0.09724425135,-0.06064723405
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Conocidos,-0.0143127193175,-0.04598894792499999,0.016224399975
+Sin ingenieros/as,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Conocidos,0.09608112943886048,-5.437241850271897e-4,0.1518282151252048
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Conocidos,-0.100643407778,-0.121551303,-0.080078049175
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Conocidos,-0.0850382329215,-0.102708457,-0.0668301872
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Conocidos,-0.0156051748565,-0.046399850175,0.013915874300000013
+Sin trabajadores/as agrícolas,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Conocidos,0.10637290459408283,0.010689740935068016,0.16227256833758902
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β destino,Conocidos,-0.08506100748325,-0.11249352624999999,-0.05546642025
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β origen,Conocidos,-0.07703530541725,-0.102525507,-0.05099071614999999
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,β destino − β origen,Conocidos,-0.008025702066,-0.051286212525000006,0.03589712367500001
+Sin las 7 de estatus alto,Sensibilidad: exclusión de ocupaciones influyentes,ω_prop promedio,Conocidos,0.06598143084975769,-0.03891211389815373,0.13025532251113867
