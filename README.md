@@ -1,4 +1,4 @@
-## Fuentes intergeneracionales de homogeneidad y segregación ocupacional: origen, destino y cercanía del vínculo en las redes de contacto de Santiago de Chile
+## Fuentes intergeneracionales de homogeneidad y segregación ocupacional en redes de contacto: Origen, destino y cercanía de vínculos en Santiago, Chile. 
 
 **Autor:** Ignacio Zavala Aránguiz · **Profesor guía:** Mauricio Bucca · **Co-guía:** Gabriel Otero
 **Comisión:** Mauricio Bucca, Andrea Canales, Tania Hutt
