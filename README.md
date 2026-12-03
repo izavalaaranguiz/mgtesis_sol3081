@@ -1,7 +1,3 @@
-# Magíster en Sociología — Tesis (SOL3081)
-
-Repositorio de mi tesis de magíster, desarrollada en el marco del curso **SOL3081**. Contiene las presentaciones asociadas al desarrollo de la tesis y el material de replicación.
-
 ## Fuentes intergeneracionales de homogeneidad y segregación ocupacional: origen, destino y cercanía del vínculo en las redes de contacto de Santiago de Chile
 
 **Autor:** Ignacio Zavala Aránguiz · **Profesor guía:** Mauricio Bucca · **Co-guía:** Gabriel Otero
@@ -9,11 +5,16 @@ Repositorio de mi tesis de magíster, desarrollada en el marco del curso **SOL30
 
 ### Resumen
 
-Las redes personales son un mecanismo por el que se reproduce la desigualdad, pero la literatura sobre su composición socioeconómica se ha anclado casi siempre en la posición actual de las personas, sin considerar el origen social ni la cercanía del vínculo. Esta tesis pregunta en qué medida las posiciones de origen y de destino se asocian con la homogeneidad y la segregación ocupacional de las redes de contacto en Santiago, y cómo varía esta relación entre lazos cercanos y conocidos. Se usan datos de la Encuesta Social de Clase, Redes y Actitudes Políticas 2025, con 1.121 adultos de la Región Metropolitana y un generador de posiciones de 27 ocupaciones. Se estima el *Covariate Model* para datos relacionales agregados (Baum, 2025), con distancias de estatus ocupacional (ISEI) respecto del origen y del destino, por separado para lazos cercanos y conocidos. Los contactos disminuyen con la distancia a ambas posiciones (−17% y −12% por cada 10 puntos de ISEI en lazos cercanos), y el origen conserva cerca de tres cuartos de su gradiente al controlar por el destino. Las covariables explican alrededor de 23% de la segregación del acceso a las ocupaciones en lazos cercanos y 10% en conocidos, sobre todo en la parte alta de la jerarquía. La tesis distingue así la homogeneidad de la segregación y muestra que el origen social deja una huella propia en las redes, más allá de la posición alcanzada.
+Este estudio examina cómo se asocian la posición de origen y de destino con la homogeneidad y la segregación ocupacional de las redes de contacto en Santiago de Chile, y cómo varía esta relación entre vínculos cercanos y de conocidos. Usando Datos Relacionales Agregados (ARD) recolectados en Santiago de Chile en 2025 sobre contactos en 27 ocupaciones distintas (N = 1, 121) y empleando un marco de análisis bayesiano, encontramos que el número de contactos aumenta a medida que estos sean más parecidos a la posición actual y de origen, donde el origen conserva cerca de tres cuartos de su pendiente aun controlando por el destino, lo que sugiere que la red adulta mantiene componentes del origen social. Esta homogeneidad es más pronunciada entre los lazos cercanos, donde el destino es más prevalente en similitud que el origen, mientras que entre los conocidos ambas posiciones no se distinguen entre sí. En cuanto a la segregación, el acceso a todas las ocupaciones excede lo esperable bajo mezcla aleatoria y sigue una forma de U, con niveles menores en los estratos medios, aunque condicional al tipo de lazo: entre los conocidos, solo las ocupaciones de estatus alto están más sobredispersas. La homogeneidad contribuye a explicar primordialmente la segregación de las ocupaciones de más alto estatus, sobre todo entre los lazos cercanos. Para el resto de la estructura ocupacional, explica una fracción muy acotada de la segregación, lo que sugiere que esta responde a otras barreras. Concluimos que la segregación ocupacional de acceso en las redes combina una lógica de estatus en las posiciones altas de la jerarquía y restricciones irreductibles a la posición socioeconómica en los estratos bajos.
 
 **Palabras clave:** redes personales; homofilia; segregación; movilidad intergeneracional; datos relacionales agregados; Chile.
 
 ---
+## Borrador de Tesis (02 de diciembre) y Material Suplementario
+
+[Borrador de Tesis](https://izavalaaranguiz.github.io/mgtesis_sol3081/replicacion_tesis/tesis_IZA.pdf)
+
+[Material Suplementario](https://izavalaaranguiz.github.io/mgtesis_sol3081/replicacion_tesis/supmat_tesis_IZA.pdf)
 
 ## Material de replicación
 
@@ -26,7 +27,7 @@ replicacion_tesis/
 └── 03_outputs/      Ajustes, tablas, archivos LaTeX y figuras
 ```
 
-La base de la encuesta no se publica, por lo que los scripts requieren que quien replique tenga acceso a ella. Los modelos se estiman con Stan (`cmdstanr`); los 18 modelos principales demoran alrededor de 3 horas en un computador de 4 núcleos.
+La base de la encuesta no se publica hasta 2027, por lo que los scripts requieren que quien replique tenga acceso a ella. Los modelos se estiman con Stan (`cmdstanr`); los 18 modelos principales demoran alrededor de 3 horas en un computador de 4 núcleos.
 
 ---
 
