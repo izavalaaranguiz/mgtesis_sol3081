@@ -47,7 +47,7 @@ Presentado en *Second Conference ECINEQ–LAC Meeting*, 28-29 Octubre 2026, Mont
 
 - **"Fuentes intergeneracionales de homogeneidad y segregación ocupacional en redes de contacto: Origen, destino y cercanía de vínculos en Santiago, Chile"**
 Presentado en *Seminario de cierre Estratificación social y redes personales, The Class Project*, 11 Diciembre 2026, Santiago.
-    - [Presentación Workshop The Class Project 11/12](https://izavalaaranguiz.github.io/mgtesis_sol3081/presentaciones/presentacion_ecineq/pres_workshop_tesis.html)
+    - [Presentación Workshop The Class Project 11/12](https://izavalaaranguiz.github.io/mgtesis_sol3081/presentaciones/presentacion_workshop/pres_workshop_tesis.html)
 
 ## Autor
 
