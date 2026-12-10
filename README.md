@@ -38,11 +38,14 @@ La base de la encuesta no se publica hasta 2027, por lo que los scripts requiere
 
 [Presentación 2 Sesión 07/10](https://izavalaaranguiz.github.io/mgtesis_sol3081/presentaciones/presentacion_2/pres_c2_tesis.html)
 
-## Presentaciones en conferencias
+## Presentaciones en conferencias y workshops
 
 - (con Gabriel Otero) **"Intergenerational sources of homogeneity and occupational segregation in contact networks. Origin, destination and tie closeness in Santiago, Chile"**
 Presentado en *Second Conference ECINEQ–LAC Meeting*, 28-29 Octubre 2026, Montevideo.
-    - [Presentación ECINEQ-LAC 29/10](https://izavalaaranguiz.github.io/mgtesis_sol3081/presentaciones/presentacion_ecineq/pres_ecineq_tesis_v2_abs.html)
+
+- **"Fuentes intergeneracionales de homogeneidad y segregación ocupacional en redes de contacto: Origen, destino y cercanía de vínculos en Santiago, Chile"**
+Presentado en *Seminario de cierre Estratificación social y redes personales, The Class Project*, 11 Diciembre 2026, Santiago.
+    - [Presentación Workshop The Class Project 11/12](https://izavalaaranguiz.github.io/mgtesis_sol3081/presentaciones/presentacion_ecineq/pres_workshop_tesis.html)
 
 ## Autor
 
