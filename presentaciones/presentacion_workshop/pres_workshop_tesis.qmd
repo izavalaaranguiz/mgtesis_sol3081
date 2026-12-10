@@ -1,0 +1,803 @@
+---
+title: "Fuentes intergeneracionales de homogeneidad y segregación ocupacional en redes de contacto"
+subtitle: |
+  **Origen, destino y cercanía de vínculos en Santiago, Chile** <br>
+  <br>
+  *Workshop Estratificación Social y Redes Personales, Fondecyt Iniciación N° 11240249*. <br>
+  11 de Diciembre 2026 <br>
+  <a href="mailto:ignacio.zavala@uc.cl">ignacio.zavala@uc.cl</a>
+author: "Ignacio Zavala Aránguiz"
+institute: |
+  Pontificia Universidad Católica de Chile
+  <div class="logos-row">
+    <img src="logos/uc-chile.png" alt="Pontificia Universidad Católica de Chile">
+    <img src="logos/anid_chile.png" alt="ANID">
+    <img src="logos/tcp.png" alt="The Class Project">
+  </div>
+lang: es
+format:
+  revealjs:
+    theme: [default, tema.scss]
+    slide-number: true
+    transition: slide
+    incremental: false
+    code-line-numbers: false
+bibliography: referencias_tesis.bib
+csl: apa.csl
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+## Las redes personales no solo reflejan la desigualdad, también contribuyen a reproducirla {.smaller}
+
+```{=html}
+<style>
+#title-slide h1.title {
+  font-size: 1.3em;
+}
+#title-slide .subtitle {
+  font-size: 0.8em;
+}
+#title-slide .institute {
+  font-size: 0.8em;
+}
+.reveal .slides {
+  font-size: 0.85em;
+}
+/* Títulos un poco más pequeños en las láminas de resultados y discusión */
+.reveal .slides section.titulo-chico h2 {
+  zoom: 0.8;
+}
+.reveal .texto-chico {
+  font-size: 0.8em;
+}
+.reveal .texto-chico ul {
+  margin-top: 0.2em;
+}
+.reveal .hipotesis p {
+  font-size: 0.92em;
+  margin: 0 0 0.6em 0;
+  line-height: 1.25;
+}
+.reveal .hipotesis .etiqueta {
+  color: #1A3A5C;
+  font-weight: bold;
+}
+.reveal table.contrib-table {
+  font-size: 0.64em;
+  width: 100%;
+  border-collapse: collapse;
+}
+.reveal table.contrib-table th,
+.reveal table.contrib-table td {
+  text-align: center;
+  padding: 2px 6px;
+  border: none;
+}
+.reveal table.contrib-table thead tr:first-child th {
+  border-bottom: 1px solid #9DB4CE;
+}
+.reveal table.contrib-table thead tr:last-child th {
+  border-bottom: 2px solid #1A3A5C;
+  color: #1A3A5C;
+}
+.reveal table.contrib-table tr.grp td {
+  border-top: 1px solid #9DB4CE;
+}
+.reveal table.contrib-table td.tie {
+  text-align: left;
+  font-weight: bold;
+  color: #1A3A5C;
+}
+.reveal table.contrib-table td.sep,
+.reveal table.contrib-table th.sep {
+  border-left: 1px solid #9DB4CE;
+}
+.reveal .discusion > ul > li {
+  margin-bottom: 0.5em;
+}
+.reveal .discusion ul ul {
+  font-size: 0.85em;
+  color: #333;
+}
+</style>
+```
+
+::: fragment
+- La información, las oportunidades de empleo y el apoyo circulan por las redes personales [@burt2010; @granovetterGettingJobStudy2010; @vantubergen2015], de modo que su **composición socioeconómica** define qué recursos son accesibles y acumulables [@lin2001; @dimaggio2012; @Bourdieu1986].
+:::
+
+::: fragment
+- Las personas tienden a asociarse con quienes se les parecen por su **ocupación**, especialmente en contextos desiguales y segregados [@mcpherson2001; @otero2021].
+:::
+
+::: fragment
+- Ello se enlaza con una discusión central de la estratificación, esto es, cuánto de la posición alcanzada y de sus recursos remite al **origen social** [@lin1999; @goldman2022].
+:::
+
+::: fragment
+- Chile es un caso informativo por su alta desigualdad, su baja movilidad intergeneracional y su marcada segregación residencial y educacional [@torche2005; @torche2014; @mendez2019], donde el contacto entre clases está estructuralmente restringido y el capital social circula por redes estratificadas [@contreras2019; @otero2021].
+  - Si la similitud con el origen y con el destino es identificable donde las barreras entre clases ya son pronunciadas, es probable que sea un rasgo generalizable de las sociedades estratificadas.
+:::
+
+::: {.highlight-box .fragment style="font-size: 1.05em;"}
+¿Cómo se asocian la posición de **origen** y de **destino** con la **homogeneidad** y la **segregación ocupacional** de las redes de contacto en Santiago, y cómo cambia esta relación entre **vínculos cercanos** y **conocidos**?
+:::
+
+::: notes
+Cerca de 1,5 minutos. La idea central es que las redes no son solo un espejo de la desigualdad, sino uno de los mecanismos por los cuales se reproduce. Chile es informativo porque, si la similitud con el origen aparece donde las barreras ya son altas, probablemente se trate de un rasgo general. Cerrar leyendo la pregunta de investigación.
+:::
+
+------------------------------------------------------------------------
+
+## La literatura ancla la similitud en la posición actual y deja tres flancos abiertos {.smaller}
+
+::: fragment
+- La similitud de las redes se ha anclado casi exclusivamente en la **ocupación actual** [@otero2021; @espinosa-rada2026], aunque el **origen social** organiza las primeras oportunidades de encuentro en la familia, el barrio y la escuela [@lareau2011; @blau1977].
+  - Esos contactos no se borran necesariamente con los cambios de posición [@newman2008; @wellman2018].
+:::
+
+::: fragment
+- La **homogeneidad** de las redes y la **segregación** entre grupos se han tratado como expresiones intercambiables de un mismo fenómeno [@otero2021; @vantubergen2015], aunque remiten a niveles distintos de análisis.
+:::
+
+::: fragment
+- La **cercanía de los vínculos** sigue poco explorada como mecanismo diferencial, pese a que los lazos cercanos son más selectivos que los conocidos [@granovetter1973; @kretschmer2025].
+:::
+
+::: notes
+Cerca de 1 minuto. El primer flanco es el origen, pues la literatura modela la similitud desde el destino. El segundo es conceptual, pues homogeneidad y segregación suelen leerse como lo mismo. El tercero es el tipo de lazo, pues los estudios que encuentran la forma de U no distinguen entre cercanos y conocidos.
+:::
+
+------------------------------------------------------------------------
+
+## Homogeneidad y segregación remiten a dos niveles de análisis {.smaller}
+
+:::::: columns
+::: {.column width="52%"}
+::: {.fragment fragment-index=1}
+- La **homogeneidad** opera a nivel del ego, esto es, cuán similares son las personas que cada individuo conoce una vez consideradas sus oportunidades de contacto [@blau1977; @mcpherson2001].
+:::
+
+::: {.fragment fragment-index=2}
+- La **segregación** opera a nivel del acceso a cada ocupación, es decir, si sus miembros son conocidos por muchas personas o solo por unos pocos círculos [@zheng2006; @diprete2011].
+:::
+
+::: {.fragment fragment-index=3}
+- Ambos niveles se vinculan por la **concentración**. Si conocer a alguien de la ocupación $k$ depende de la cercanía con ella, los contactos se acumulan en pocos egos y los conteos se sobredispersan ($\omega > 1$).
+:::
+
+::: {.highlight-box .fragment fragment-index=4}
+Tratamos su relación como una pregunta empírica, esto es, **cuánta de la segregación responde a la similitud de estatus**.
+:::
+:::
+
+:::: {.column width="48%"}
+::: {.fragment fragment-index=3}
+```{r}
+#| label: fig-seg
+#| fig-cap: "Distribuciones ilustrativas (simuladas) del número de contactos en una ocupación *k*, con la misma media en ambos paneles; el segundo concentra el acceso (ω = 3). Elaboración propia."
+#| fig-width: 5.4
+#| fig-height: 5.4
+#| fig-dpi: 200
+#| fig-align: center
+#| out-width: "100%"
+#| dev: ragg_png
+
+library(ggplot2)
+
+fam <- "Gill Sans MT"   # misma familia que las láminas (tema.scss)
+navy <- "#1A3A5C"; mid <- "#5B7FA6"; grey <- "#555555"
+
+x     <- 0:8
+omega <- 3                       # sobredispersión ilustrativa
+mu    <- 1                       # misma media en ambos paneles
+lab1  <- 'bold("Acceso distribuido,")~~bold(omega)~bold("= 1")'
+lab2  <- 'bold("Acceso concentrado,")~~bold(omega)~bold("> 1")'
+
+d <- rbind(
+  data.frame(x = x, p = dpois(x, mu),                                 panel = lab1),
+  data.frame(x = x, p = dnbinom(x, size = mu / (omega - 1), mu = mu), panel = lab2)
+)
+d$panel <- factor(d$panel, levels = c(lab1, lab2))
+
+ggplot(d, aes(x, p, fill = panel)) +
+  geom_col(width = 0.7) +
+  geom_vline(xintercept = mu, linetype = "dashed", colour = grey, linewidth = 0.6) +
+  annotate("text", x = mu + 0.15, y = 0.66, label = "misma media", hjust = 0,
+           colour = grey, size = 4.2, family = fam) +
+  facet_wrap(~ panel, ncol = 1, labeller = label_parsed) +
+  scale_fill_manual(values = c(mid, navy), guide = "none") +
+  scale_x_continuous(breaks = seq(0, 8, 2)) +
+  scale_y_continuous(labels = scales::percent_format(accuracy = 1),
+                     limits = c(0, 0.72), breaks = seq(0, 0.6, 0.2)) +
+  labs(x = "Número de contactos en la ocupación k", y = "Proporción de egos") +
+  theme_minimal(base_family = fam, base_size = 15) +
+  theme(
+    strip.text         = element_text(face = "bold", colour = navy, hjust = 0, size = 14),
+    panel.grid.minor   = element_blank(),
+    panel.grid.major.x = element_blank(),
+    axis.title         = element_text(colour = grey),
+    axis.line          = element_line(colour = "grey30", linewidth = 0.4)
+  )
+```
+:::
+::::
+::::::
+
+::: notes
+Cerca de 1,5 minutos. No decir que son cosas distintas, sino que operan en niveles distintos. La figura es ilustrativa y no corresponde a datos. Ambos paneles tienen el mismo promedio de contactos en la ocupación k, pero en el segundo se concentran en pocos egos. Omega mayor que 1 mide esa concentración, y se lee como segregación en la medida en que la concentración sigue barreras de acceso. Un mismo gradiente de similitud puede producir niveles distintos de segregación según cómo se distribuyan las posiciones en la población (Blau), y una ocupación puede estar segregada por razones ajenas a la similitud socioeconómica.
+:::
+
+------------------------------------------------------------------------
+
+## Las hipótesis articulan el nivel del ego y el nivel de la ocupación {.smaller}
+
+:::::: columns
+::: {.column width="55%"}
+::: r-stack
+![](figuras/hipotesis/paso_1.png){width="100%"}
+
+![](figuras/hipotesis/paso_2.png){.fragment fragment-index=1 width="100%"}
+
+![](figuras/hipotesis/paso_3.png){.fragment fragment-index=2 width="100%"}
+
+![](figuras/hipotesis/paso_4.png){.fragment fragment-index=3 width="100%"}
+
+![](figuras/hipotesis/paso_5.png){.fragment fragment-index=4 width="100%"}
+:::
+:::
+
+:::: {.column width="45%"}
+::: hipotesis
+<span class="etiqueta">H1a.</span> *El número de contactos aumenta cuanto más parecidos sean respecto del destino y, controlando por este, respecto del origen* [@lin1999; @bourdieu2008].
+
+::: {.fragment fragment-index=1}
+<span class="etiqueta">H1b.</span> *Este aumento es más pronunciado en los lazos cercanos que en los conocidos* [@lin2001; @kretschmer2025].
+:::
+
+::: {.fragment fragment-index=2}
+<span class="etiqueta">H2.</span> *Las ocupaciones de estatus alto y bajo están más segregadas en su acceso que las de estatus medio* [@blau1967; @otero2021].
+:::
+
+::: {.fragment fragment-index=3}
+<span class="etiqueta">H3a.</span> *La homogeneidad, respecto del destino y del origen, da cuenta de parte de la segregación de las ocupaciones* [@blau1977; @vantubergen2015].
+:::
+
+::: {.fragment fragment-index=4}
+<span class="etiqueta">H3b.</span> *La segregación explicada por la similitud de estatus es mayor en los lazos cercanos que en los conocidos* [@mcmillan2022; @kretschmer2025].
+:::
+:::
+::::
+::::::
+
+::: notes
+Cerca de 2,5 minutos, un clic por hipótesis. H1a se opone a la expectativa de aculturación de Blau y Duncan, según la cual la red se reorganiza en torno a la posición alcanzada; la tesis sostiene que el origen persiste por la continuidad de contextos y vínculos tempranos y por la histéresis del habitus. H1b se apoya en la selectividad de los lazos cercanos, que en términos de Lin corresponden a la acción expresiva. H2 recoge la forma de U de Otero et al., con clausura en la cima y exclusión en la base. H3a plantea que la similitud de estatus explica parte de la segregación, aunque solo parcialmente. H3b traslada la selectividad de los lazos cercanos al nivel de la segregación. Todas las hipótesis se evalúan como asociaciones.
+:::
+
+------------------------------------------------------------------------
+
+## Datos originales de 1.121 personas sobre sus contactos en 27 ocupaciones {.smaller}
+
+:::::: columns
+::: {.column width="46%"}
+::: {.fragment fragment-index=1}
+Utilizamos el *Social Survey of Class, Networks and Political Attitudes* (SSCNPA), levantado en 2025 en 42 comunas de la Región Metropolitana mediante un diseño probabilístico, multietápico y estratificado, con entrevistas cara a cara. La muestra analítica comprende **1.121 personas**.
+:::
+
+::: {.fragment fragment-index=2}
+El instrumento adopta la forma de Datos Relacionales Agregados (ARD) [@killworth1998a; @zheng2006] y pregunta *"¿Cuántas personas conoce que trabajen como…?"* para 27 ocupaciones [@mccormick2013] y, de ese total, cuántas son amigos cercanos o familiares, lo que resulta en 30.267 díadas ego ocupación.
+:::
+
+::: {.fragment fragment-index=3}
+De ello derivamos los **lazos cercanos** $f_{ik}$ y los **conocidos** $w_{ik} = c_{ik} - f_{ik}$, y estimamos todos los modelos por separado para cada tipo de lazo.
+:::
+
+::: {.fragment fragment-index=4}
+Cada ocupación tiene su puntaje ISEI-08 [@ganzeboom1992] y se agrupa en estatus alto (ISEI ≥ 66), medio (41 a 65) y bajo (≤ 40) [@vantubergen2015], mientras que su tamaño $m_k$ proviene de CASEN 2024.
+:::
+:::
+
+:::: {.column width="54%"}
+::: {.fragment fragment-index=2}
+```{=html}
+<figure class="quarto-figure quarto-figure-center">
+<table class="occ-table">
+  <thead>
+    <tr><th>Alto (ISEI ≥ 66)</th><th>Medio (41 a 65)</th><th>Bajo (ISEI ≤ 40)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Médicos/as (89)</td><td>Profesores/as ed. media/básica (63)</td><td>Mecánicos/as de autos (39)</td></tr>
+    <tr><td>Abogados/as (85)</td><td>Trabajadores/as sociales (59)</td><td>Conductores de camiones (36)</td></tr>
+    <tr><td>Profesores/as universitarios (76)</td><td>Carabineros/as y policías (53)</td><td>Cajeros/as de supermercado (31)</td></tr>
+    <tr><td>Ingenieros/as civiles/industriales (72)</td><td>Enfermeros/as y TENS (48)</td><td>Vendedores/as de tiendas (31)</td></tr>
+    <tr><td>Arquitectos/as (71)</td><td>Contadores/as (47)</td><td>Repartidores/as (30)</td></tr>
+    <tr><td>Altos funcionarios de gobierno (70)</td><td>Educadores/as de párvulos (47)</td><td>Cocineros/as (27)</td></tr>
+    <tr><td>Gerentes/as grandes empresas (70)</td><td>Comerciantes/dueños de locales (45)</td><td>Guardias de seguridad (27)</td></tr>
+    <tr><td></td><td>Electricistas (43)</td><td>Vendedores/as ambulantes (26)</td></tr>
+    <tr><td></td><td>Secretarios/as (42)</td><td>Obreros/as construcción/fábricas (24)</td></tr>
+    <tr><td></td><td></td><td>Auxiliares/aseadores de oficina (16)</td></tr>
+    <tr><td></td><td></td><td>Trabajadores/as agrícolas (16)</td></tr>
+  </tbody>
+</table>
+<figcaption>Las 27 ocupaciones del instrumento según estrato de estatus (puntaje ISEI-08 entre paréntesis). Fuente SSCNPA (2025).</figcaption>
+</figure>
+```
+:::
+::::
+::::::
+
+::: notes
+Cerca de 1,5 minutos. Diez estratos territoriales, zonas censales, viviendas y, en cada hogar, el adulto con el cumpleaños más reciente. El instrumento no enumera vínculos uno a uno, sino que pregunta cuántas personas conoce en cada ocupación. A diferencia de ISSP 2017 (dicotómico) o ELSOC y GSS (ordinales), aquí el reporte es un conteo, lo que permite estimar con más precisión. El instrumento no distingue familiares de amigos entre los lazos cercanos.
+:::
+
+------------------------------------------------------------------------
+
+## La homogeneidad se mide como distancia de estatus al destino y al origen {.smaller}
+
+:::::: columns
+::: {.column width="55%"}
+::: {.fragment fragment-index=1}
+Para cada ego $i$ consideramos dos posiciones de referencia [@espinosa-rada2026]. El **destino** corresponde al ISEI de su ocupación actual y el **origen** al ISEI de la ocupación del sostenedor del hogar cuando tenía 15 años. Ambas posiciones se correlacionan moderadamente ($\rho = 0{,}52$).
+:::
+
+::: {.fragment fragment-index=2}
+$$D^{\text{ref}}_{ik} = \frac{\lvert \mathrm{ISEI}_k - \mathrm{ISEI}^{\text{ref}}_i \rvert}{10}, \qquad \text{ref} \in \{\text{dest}, \text{orig}\}$$
+:::
+
+::: {.fragment fragment-index=3}
+Para un contador ($\mathrm{ISEI}^{\text{dest}}_i = 47$) cuyo sostenedor era vendedor de tienda ($\mathrm{ISEI}^{\text{orig}}_i = 31$), la ocupación de abogado ($\mathrm{ISEI}_k = 85$) se ubica a 38 puntos de su destino y a 54 de su origen.
+:::
+:::
+
+::: {.column width="45%"}
+::: {.highlight-box .fragment fragment-index=4}
+Cada coeficiente $\beta$ se expresa por cada 10 puntos ISEI de distancia y se lee como un cambio porcentual en los contactos esperados,
+
+$$100\,(e^{\beta}-1).$$
+
+Así, $\beta = -0{,}186$ implica un 17,0% menos de contactos cercanos por cada 10 puntos y un 42,8% menos a 30 puntos, pues el efecto es multiplicativo.
+:::
+:::
+::::::
+
+::: notes
+Cerca de 1,5 minutos. Usamos distancia absoluta, de modo que se mide cuán lejos está una ocupación de cada ancla, sin importar si está arriba o abajo. Para los 189 egos sin ocupación propia ni última ocupación (16,9%) el destino se asignó desde el sostenedor; reestimar sin ellos cambia los coeficientes en promedio 0,01. Decir despacio la regla de lectura, pues es la clave de los resultados.
+:::
+
+------------------------------------------------------------------------
+
+## Del modelo de efectos de barrera al modelo con covariables y distancias {.smaller}
+
+:::::: columns
+::: {.column width="57%"}
+::: {.fragment fragment-index=1}
+Cuando la propensión a conocer a miembros de una ocupación varía entre individuos, los conteos se sobredispersan. El **modelo de efectos de barrera** recoge esa heterogeneidad en $\omega_k$, donde $\omega_k = 1$ corresponde a mezcla aleatoria y $\omega_k > 1$ a segregación del acceso a $k$ [@zheng2006; @diprete2011; @baum2025].
+
+$$y_{ik} \sim \text{NegBin}(\mu_{ik},\ \omega_k), \qquad \mathbb{V}[y_{ik}] = \omega_k\, \mu_{ik}$$
+:::
+
+::: {.fragment fragment-index=2}
+El **modelo con covariables** de @baum2025, que extendemos con dos términos diádicos de distancia, descompone esa propensión en una parte explicada y una sobredispersión residual $\omega'_k$.
+
+$$\log \mu_{ik} = \alpha_i + \log m_k + \pi_k + \sum_{l} \delta_{lk} X_{li} + \beta_d\, D^{\text{dest}}_{ik} + \beta_o\, D^{\text{orig}}_{ik}$$
+:::
+:::
+
+:::: {.column width="43%"}
+::: {.fragment fragment-index=2}
+```{=html}
+<figure class="quarto-figure quarto-figure-center">
+<table class="occ-table model-table">
+  <thead>
+    <tr><th></th><th>Barrera</th><th>Completo</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><b>Considera</b></td><td>sociabilidad, tamaño y prevalencia de la ocupación</td><td>lo anterior, covariables del ego y dos distancias</td></tr>
+    <tr><td><b>Sobredispersión</b></td><td><i>ω</i><sub>k</sub></td><td><i>ω′</i><sub>k</sub></td></tr>
+    <tr><td><b>Se lee como</b></td><td>segregación total</td><td>segregación no explicada</td></tr>
+  </tbody>
+</table>
+<figcaption>Modelos cuyas sobredispersiones se comparan. La derivación hasta la binomial negativa se presenta en el Anexo A.</figcaption>
+</figure>
+```
+:::
+
+::: {.highlight-box .fragment fragment-index=3}
+Las covariables $X_{li}$ incluyen escolaridad, sexo, edad, hijos, pareja y tamaño de la comuna, con efectos $\delta_{lk}$ propios de cada ocupación, mientras que $\beta_d$ y $\beta_o$ son comunes a las 27 ocupaciones.
+
+Siguiendo la tradición de los modelos ARD [@zheng2006; @diprete2011; @baum2025], estimamos los modelos en un marco bayesiano con Stan [@carpenter2017], con cuatro cadenas de 2.000 iteraciones por tipo de lazo.
+:::
+::::
+::::::
+
+::: notes
+Cerca de 2 minutos. Solo mencionar la idea de barrera, sin recorrer la escalera de modelos, que queda en el Anexo A. Si todos tuvieran la misma propensión a conocer a cualquiera, los conteos serían Poisson; cuando la propensión varía, la varianza excede la media por un factor omega. El marco bayesiano se justifica porque cada sociabilidad se estima con 27 conteos, en su mayoría ceros, y porque la incertidumbre de las cantidades derivadas se obtiene directamente de las simulaciones posteriores. Los priors son débilmente informativos y los diagnósticos están en el Material Suplementario.
+:::
+
+------------------------------------------------------------------------
+
+## Dos cantidades resumen cuánto de la segregación explican las covariables {.smaller}
+
+:::::: columns
+::: {.column width="52%"}
+::: {.fragment fragment-index=1}
+La **proporción explicada** funciona como un análogo del $R^2$ y va de 0 a 1 [@mccormick2010; @baum2025].
+
+$$\omega^{\text{prop}}_k = \frac{\omega_k - \omega'_k}{\omega_k - 1}$$
+:::
+
+::: {.fragment fragment-index=2}
+El **aporte único** de un bloque $X_b$ funciona como un $R^2$ incremental y se obtiene al comparar el modelo completo con uno que lo omite.
+
+$$\Delta\omega^{\text{prop}}_k(X_b) = \omega^{\text{prop}}_{k,\text{completo}} - \omega^{\text{prop}}_{k,\text{sin } X_b}$$
+:::
+
+::: {.fragment fragment-index=3}
+Su magnitud se expresa mediante el $f^2$ de @cohen2013, $f^2_{\Delta\omega} = \Delta\omega^{\text{prop}}_k / (1 - \omega^{\text{prop}}_k)$, con umbrales de 0,02, 0,15 y 0,35 como heurístico.
+:::
+:::
+
+:::: {.column width="48%"}
+::: {.fragment fragment-index=2}
+```{=html}
+<figure class="quarto-figure quarto-figure-center">
+<table class="occ-table model-table">
+  <thead>
+    <tr><th>Modelo</th><th>Variables</th><th>Evalúa</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Barrera</td><td><i>α</i><sub>i</sub>, log <i>m</i><sub>k</sub>, <i>π</i><sub>k</sub></td><td><i>ω</i><sub>k</sub> (H2)</td></tr>
+    <tr><td>Completo</td><td>distancias y covariables</td><td><i>β</i> (H1a, H1b) y <i>ω</i><sup>prop</sup> (H3b)</td></tr>
+    <tr><td>Sin destino o sin origen</td><td>completo sin una distancia</td><td>Δ<i>ω</i><sup>prop</sup> de cada ancla (H3a)</td></tr>
+    <tr><td>Sin distancias</td><td>completo sin ambas distancias</td><td>Δ<i>ω</i><sup>prop</sup> de la similitud (H3a, H3b)</td></tr>
+    <tr><td>Sin bloque</td><td>completo sin escolaridad, sexo, sociodemográficas o comuna</td><td>Δ<i>ω</i><sup>prop</sup> de cada bloque</td></tr>
+  </tbody>
+</table>
+<figcaption>Especificaciones estimadas para cada tipo de lazo.</figcaption>
+</figure>
+```
+:::
+
+::: {.highlight-box .fragment fragment-index=4}
+Como $\omega_k$ escala con el promedio de contactos, comparamos lazos cercanos y conocidos mediante $\omega^{\text{prop}}_k$ y $\Delta\omega^{\text{prop}}_k$, y no mediante los niveles de $\omega$.
+:::
+::::
+::::::
+
+::: notes
+Cerca de 1,5 minutos. El exceso de sobredispersión se divide en una parte explicada y un residuo. El aporte único mide cuánta segregación deja de explicarse al retirar un bloque manteniendo los demás. Cuando dos bloques están correlacionados, como destino y escolaridad, la parte común no aparece en el aporte único de ninguno, de modo que los aportes únicos no suman el total; la diferencia indica lo compartido.
+:::
+
+------------------------------------------------------------------------
+
+## Los contactos disminuyen con la distancia al destino y al origen, con mayor fuerza entre los lazos cercanos {.smaller .titulo-chico}
+
+![Coeficientes de distancia según tipo de lazo, por cada 10 puntos ISEI. Medias posteriores e IC al 95%. Punto lleno, modelo completo; punto hueco, modelo que omite la otra distancia. N = 1.121 egos y 30.267 díadas.](figuras/fig1_coef_distancias.png){width="96%" fig-align="center"}
+
+:::::: {.columns .texto-chico}
+::: {.column width="50%"}
+::: {.fragment fragment-index=1}
+- Por cada 10 puntos de distancia, los contactos cercanos caen un **17,0%** respecto del destino y un **12,4%** respecto del origen, y los conocidos un 9,1% y un 8,1%.
+:::
+
+::: {.fragment fragment-index=2}
+- Al incluir ambas distancias, el origen retiene **cerca de tres cuartos** de su asociación (75% y 79%), de modo que, a igual destino, se reportan menos contactos cuanto más se aleja la ocupación del estatus del hogar de origen.
+:::
+:::
+
+::: {.column width="50%"}
+::: {.fragment fragment-index=3}
+- El destino pesa más que el origen **solo entre los lazos cercanos** ($P > 0{,}99$, frente a $0{,}76$ entre los conocidos).
+- Los lazos cercanos superan a los conocidos respecto de ambas posiciones, en apoyo de **H1a y H1b**.
+:::
+:::
+::::::
+
+::: notes
+Cerca de 2,5 minutos. Primero la línea punteada en cero, luego rojo para cercanos y azul para conocidos. Cercanos, destino β = −0,186 y origen β = −0,132; conocidos, −0,095 y −0,084. La diferencia entre destino y origen es −0,054 en cercanos y −0,011 en conocidos. Los puntos huecos muestran que, por separado, cada distancia recoge parte de la otra, pero lo compartido es acotado. Quienes se han desplazado en la estructura ocupacional siguen portando en sus redes la marca de su posición de origen. El coeficiente del destino es sensible a la escolaridad, pues al omitirla crece un 39% en cercanos y un 78% en conocidos, frente a un 15% y un 19% en el origen. La heterogeneidad del gradiente por estrato está en el Anexo B.
+:::
+
+------------------------------------------------------------------------
+
+## Todas las ocupaciones están segregadas, sobre todo en los extremos de la jerarquía {.smaller .titulo-chico}
+
+![Sobredispersión por ocupación en el modelo de barrera ($\omega_k$) y en el modelo completo ($\omega'_k$), según tipo de lazo. Ocupaciones ordenadas por ISEI. La línea discontinua indica mezcla aleatoria.](figuras/fig2_omega_ocupaciones.png){width="97%" fig-align="center"}
+
+::: notes
+Cerca de 1,5 minutos. Azul sin covariables, rojo con covariables. Los niveles de omega no son comparables entre paneles, por lo que se lee la forma de cada perfil. Primero, todas las ocupaciones exceden la mezcla aleatoria, incluso los electricistas entre los cercanos (1,11). Segundo, las más segregadas reúnen ambos extremos, como profesores universitarios, altos funcionarios y médicos, junto a trabajadores agrícolas (3,06) y vendedores ambulantes (3,03). Tercero, las menos segregadas son oficios y servicios de uso corriente, como electricistas, mecánicos, contadores y guardias, aunque profesores, carabineros y enfermeros figuran entre las más sobredispersas del estrato medio. Cuarto, con las covariables el perfil se aplana sobre todo en la cima (abogados de 2,42 a 1,62) y apenas en la base (trabajadores agrícolas de 3,06 a 2,99).
+:::
+
+------------------------------------------------------------------------
+
+## Las covariables explican una fracción acotada de la segregación, concentrada en la cima {.smaller .titulo-chico}
+
+:::::: columns
+::: {.column width="70%"}
+![Proporción de la sobredispersión explicada por las covariables ($\omega^{\text{prop}}_k$), por ocupación y tipo de lazo. Líneas punteadas, promedio de las 27 ocupaciones.](figuras/fig3_omega_prop.png){width="100%"}
+:::
+
+:::: {.column width="30%"}
+::: {.texto-chico}
+::: {.fragment fragment-index=1}
+- En promedio, las covariables explican el **23%** de la segregación entre los lazos cercanos y el **10%** entre los conocidos.
+:::
+
+::: {.fragment fragment-index=2}
+- Lo explicado crece con el estatus de la ocupación, con ingenieros (0,65) y abogados (0,56) a la cabeza entre los cercanos.
+:::
+
+::: {.fragment fragment-index=3}
+- En la base, la mayor parte de la segregación queda sin explicar.
+:::
+:::
+::::
+::::::
+
+::: notes
+Cerca de 1 minuto. La correlación entre la proporción explicada y el ISEI es de 0,71 en cercanos y 0,78 en conocidos. Los valores menores son trabajadores agrícolas y auxiliares de aseo, cercanos a cero; los negativos se leen como nada explicado. La proporción explicada es mayor entre los cercanos en las 27 ocupaciones. La siguiente lámina resume esto por estrato y separa el aporte de cada covariable.
+:::
+
+------------------------------------------------------------------------
+
+## La forma de U aparece entre los cercanos y la similitud de estatus explica sobre todo la cima {.smaller .titulo-chico}
+
+```{=html}
+<figure class="quarto-figure quarto-figure-center">
+<table class="contrib-table">
+  <thead>
+    <tr>
+      <th colspan="3"></th>
+      <th colspan="3" class="sep">Segregación</th>
+      <th colspan="5" class="sep">Aporte único Δ<i>ω</i><sup>prop</sup><sub>k</sub></th>
+    </tr>
+    <tr>
+      <th style="text-align:left;">Vínculo</th><th>Estatus</th><th><i>n</i><sub>k</sub></th>
+      <th class="sep"><i>ω</i><sub>k</sub> basal</th><th><i>ω′</i><sub>k</sub> completo</th><th><i>ω</i><sup>prop</sup><sub>k</sub></th>
+      <th class="sep">Destino</th><th>Origen</th><th>Ambas distancias</th><th>Escolaridad</th><th>Sexo</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="grp"><td class="tie" rowspan="3">Lazos cercanos</td><td>Alto</td><td>7</td><td class="sep"><b>2,44</b></td><td>1,85</td><td>0,43</td><td class="sep">0,053</td><td>0,023</td><td>0,109</td><td>0,055</td><td>0,004</td></tr>
+    <tr><td>Medio</td><td>9</td><td class="sep">1,85</td><td>1,70</td><td>0,18</td><td class="sep">0,028</td><td>0,007</td><td>0,040</td><td>0,036</td><td>0,041</td></tr>
+    <tr><td>Bajo</td><td>11</td><td class="sep"><b>2,05</b></td><td>1,91</td><td>0,13</td><td class="sep">0,029</td><td>0,017</td><td>0,057</td><td>0,011</td><td>0,016</td></tr>
+    <tr class="grp"><td class="tie" rowspan="3">Conocidos</td><td>Alto</td><td>7</td><td class="sep"><b>3,49</b></td><td>2,93</td><td>0,24</td><td class="sep">0,013</td><td>0,008</td><td>0,028</td><td>0,058</td><td>0,007</td></tr>
+    <tr><td>Medio</td><td>9</td><td class="sep">2,75</td><td>2,60</td><td>0,08</td><td class="sep">0,003</td><td>0,002</td><td>0,004</td><td>0,024</td><td>0,016</td></tr>
+    <tr><td>Bajo</td><td>11</td><td class="sep">2,77</td><td>2,70</td><td>0,03</td><td class="sep">0,000</td><td>0,007</td><td>0,008</td><td>0,001</td><td>0,016</td></tr>
+  </tbody>
+</table>
+<figcaption>Medias posteriores promediadas sobre las ocupaciones de cada estrato (alto ≥ 66, medio 41 a 65, bajo ≤ 40). Δ<i>ω</i><sup>prop</sup> es la segregación que deja de explicarse al retirar cada bloque del modelo completo. Los niveles de <i>ω</i> no son comparables entre tipos de lazo. Fuente SSCNPA (2025).</figcaption>
+</figure>
+```
+
+:::::: {.columns .texto-chico}
+::: {.column width="50%"}
+::: {.fragment fragment-index=1}
+- Entre los cercanos la segregación es mayor en ambos extremos y entre los conocidos solo en la cima, por lo que **H2 recibe apoyo parcial**.
+:::
+
+::: {.fragment fragment-index=2}
+- Lo explicado decrece del estrato alto al bajo, tanto entre los cercanos (43%, 18% y 13%) como entre los conocidos (24%, 8% y 3%).
+:::
+:::
+
+::: {.column width="50%"}
+::: {.fragment fragment-index=3}
+- Ambas distancias aportan 0,065 entre los cercanos y 0,012 entre los conocidos, sobre todo en la cima del círculo íntimo (0,109), donde la escolaridad aporta tanto como el destino. **H3a recibe apoyo parcial**.
+:::
+
+::: {.fragment fragment-index=4}
+- La segregación explicada es mayor entre los cercanos en las 27 ocupaciones, en apoyo de **H3b**.
+:::
+:::
+::::::
+
+::: notes
+Cerca de 2 minutos. Leer la tabla por bloques. En la columna basal de los cercanos, 2,44, 1,85 y 2,05, la forma de U. Entre los conocidos la mediana del estrato bajo (2,31) es incluso menor que la del medio (2,77), pues el extremo inferior combina ocupaciones muy segregadas con otras cercanas a la mezcla aleatoria; con terciles la U aparece también entre los conocidos, y desaparece al excluir electricistas, mecánicos y contadores, por lo que esta conclusión es sensible al corte. En el aporte único, ambas distancias en la cima del círculo íntimo equivalen a un efecto mediano ($f^2 = 0{,}19$). La escolaridad pesa entre gerentes (0,140), secretarios (0,113) y contadores (0,097), y el sexo en el estrato medio, entre educadores de párvulos (0,114) y enfermeros (0,093).
+:::
+
+------------------------------------------------------------------------
+
+## Discusión {.smaller .titulo-chico}
+
+::: discusion
+::: fragment
+- El origen persiste en las redes adultas a igual destino, mientras que el destino pesa más solo en el círculo íntimo (H1a y H1b).
+  - Continuidad de contextos y vínculos tempranos e histéresis del *habitus* [@bourdieu2008; @wellman2018; @goldman2022].
+  - Selección sobre la posición actual en los vínculos que exigen mayor inversión [@lin2001; @kretschmer2025].
+:::
+
+::: fragment
+- La segregación sigue una forma de U entre los cercanos, mientras que entre los conocidos solo destaca la cima (H2).
+  - Clausura de los grupos altos sobre sus contextos de encuentro [@bourdieu2008; @otero2021].
+  - Contacto instrumental con oficios y servicios de uso cotidiano en el estrato medio [@feld1981; @cepic2020].
+:::
+
+::: fragment
+- La similitud de estatus explica la segregación sobre todo en la cima y apenas en la base (H3a y H3b).
+  - Lógica jerárquica de estatus y credenciales en la cima [@zimmerman2019; @barrios-fernandez2026].
+  - Barreras adscritas de género, territorio y reclutamiento en la base [@block2023; @otero2022; @lin2022].
+:::
+:::
+
+::: {.highlight-box .fragment}
+Los grupos bajos parecen estar al alcance de muchos, pero en la intimidad de pocos.
+:::
+
+::: notes
+Cerca de 2 minutos, cierre. Primer punto, quienes se han desplazado en la estructura ocupacional siguen portando en sus redes la marca de su origen; que el origen no se distinga del destino entre los conocidos sugiere que perdura más en contextos de encuentro heredados que en la elección deliberada de los vínculos. Segundo punto, la menor segregación del estrato medio invita a leer con cautela la función de puente atribuida a las clases medias. Tercer punto, la segregación del acceso combina una lógica jerárquica en la cima y una lógica adscrita en la base, por lo que leerla solo como similitud de estatus sobrestima el peso de la jerarquía y oculta las barreras de los estratos bajos. Limitaciones si hay preguntas. El exceso de dispersión puede provenir de errores de reporte o de contactos conocidos en paquete; el error de recuerdo puede ser mayor entre los conocidos; no se distingue familia de amistad; y si la red contribuye al destino, condicionar en este haría conservadora la estimación del origen.
+:::
+
+------------------------------------------------------------------------
+
+## ¡Gracias! {.smaller}
+
+**Financiamiento**: Este trabajo fue apoyado y financiado por la Agencia Nacional de Investigación y Desarrollo (ANID) del Ministerio de Ciencia, Tecnología, Conocimiento e Innovación de Chile, proyecto ANID/FONDECYT/11240249.
+
+La primera versión de esta tesis y su material suplementario se encuentran disponibles [**aquí**](https://github.com/izavalaaranguiz/mgtesis_sol3081).
+
+## Referencias {.smaller .scrollable}
+
+::: {#refs}
+:::
+
+------------------------------------------------------------------------
+
+## Anexo A. Del modelo de mezcla aleatoria a la binomial negativa {.smaller}
+
+::: {.fragment fragment-index=1}
+Bajo mezcla aleatoria y un grado común $d$, los conteos dependen solo del tamaño de cada ocupación [@erdos1959]. Reemplazar $d$ por un grado individual $d_i = e^{\alpha_i}$ reconoce que las personas difieren en su sociabilidad [@baum2025].
+
+$$y_{ik} \sim \text{Poisson}(d\, m_k) \;\longrightarrow\; y_{ik} \sim \text{Poisson}\big(\exp(\alpha_i + \log m_k)\big)$$
+:::
+
+::: {.fragment fragment-index=2}
+La prevalencia $b_k = m_k e^{\pi_k}$ relaja la proporcionalidad respecto del tamaño, y $g_{ik}$ recoge la propensión relativa de $i$ a conocer a miembros de $k$ [@zheng2006].
+
+$$y_{ik} \mid g_{ik} \sim \text{Poisson}\big(\exp(\alpha_i + \log m_k + \pi_k + \log g_{ik})\big)$$
+:::
+
+::: {.fragment fragment-index=3}
+Como estimar cada $g_{ik}$ supondría un parámetro por díada, se asume que provienen de una distribución Gamma de media 1 y se integran fuera de la verosimilitud, lo que da lugar al modelo de efectos de barrera [@zheng2006; @ward2026].
+
+$$g_{ik} \sim \text{Gamma}\!\left(1,\ \tfrac{1}{\omega_k - 1}\right) \;\Longrightarrow\; y_{ik} \sim \text{NegBin}(\mu_{ik},\ \omega_k), \qquad \mathbb{V}[y_{ik}] = \omega_k\, \mu_{ik}$$
+:::
+
+::: notes
+Solo para preguntas. Cada paso relaja un supuesto sobre la formación de los vínculos. La lectura de omega como segregación supone que el exceso de dispersión proviene de barreras de acceso y no de errores de reporte, de contactos conocidos en paquete o de diferencias de sociabilidad no captadas por alfa. Alfa y pi solo aparecen sumados, por lo que se renormalizan en cada simulación posterior; ello no altera los beta, los delta, los omega ni las predicciones.
+:::
+
+------------------------------------------------------------------------
+
+## Anexo B. El gradiente se intensifica hacia la cima y el peso del destino depende del origen del ego {.smaller .titulo-chico}
+
+:::::: columns
+::: {.column width="60%"}
+![Coeficientes de distancia según el estrato de origen del ego (A) y el estatus de la ocupación (B). Medias posteriores e IC al 95% por cada 10 puntos ISEI. Material Suplementario, Sección S7.](figuras/fig5_heterogeneidad.png){width="100%"}
+:::
+
+:::: {.column width="40%"}
+::: {.texto-chico}
+- Según el estatus de la ocupación (panel B), el gradiente es negativo en los tres estratos, aunque más pronunciado hacia la cima ($-0{,}224$ para el destino entre los cercanos) y más débil hacia el estrato medio ($-0{,}143$).
+- Como casi todos los egos se ubican por debajo de la cima, esa pendiente indica cuán rápido se pierde el acceso a las ocupaciones de élite al descender en la jerarquía.
+- Según el origen del ego (panel A), la mayor pendiente del destino entre los cercanos se concentra en quienes provienen de hogares de estatus medio y alto, mientras que entre los de origen bajo ambas posiciones pesan de forma similar ($-0{,}178$ y $-0{,}157$).
+:::
+::::
+::::::
+
+::: notes
+Solo para preguntas. El estrato medio reproduce la forma de U de la segregación, pues sus ocupaciones son a la vez las menos segregadas y aquellas cuyo contacto menos depende de la distancia. La debilidad de la pendiente del origen en el estrato medio ($-0{,}058$) depende del corte, pues con terciles se acerca a la de los demás. En el panel A el estrato de origen se confunde con la dirección de la movilidad, pues desde abajo casi solo se puede ascender, y el estrato alto es pequeño (133 egos).
+:::
+
+------------------------------------------------------------------------
+
+## Anexo C. Distribuciones a priori {.smaller}
+
+```{=html}
+<figure class="quarto-figure quarto-figure-center">
+<table class="occ-table model-table" style="font-size:0.72em;">
+  <thead>
+    <tr><th>Parámetro</th><th>Prior</th><th>Supuesto</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><i>β</i><sub>d</sub>, <i>β</i><sub>o</sub></td><td><i>N</i>(0, 1)</td><td>El 95% de la probabilidad a priori está entre −2 y 2, de modo que cualquier efecto plausible de la distancia cabe.</td></tr>
+    <tr><td><i>π</i><sub>k</sub></td><td><i>N</i>(0, 2)</td><td>Centrado en la mezcla proporcional, admite que una ocupación se conozca hasta unas 55 veces más o menos de lo que predice su tamaño.</td></tr>
+    <tr><td><i>μ</i><sub>α</sub></td><td><i>N</i>(0, 5)</td><td>Prácticamente sin restricción sobre el tamaño medio de la red.</td></tr>
+    <tr><td><i>σ</i><sub>α</sub></td><td><i>N</i><sup>+</sup>(0, 2)</td><td>La sociabilidad varía entre egos, sin fijar cuánto.</td></tr>
+    <tr><td><i>τ</i><sub>l</sub></td><td><i>N</i><sup>+</sup>(0, 1)</td><td>Los efectos de una misma covariable en distintas ocupaciones no son arbitrariamente distintos entre sí.</td></tr>
+    <tr><td><i>ω</i><sub>k</sub> − 1</td><td>Gamma(2; 0,5)</td><td>Respeta <i>ω</i><sub>k</sub> ≥ 1 sin tope superior, con poca probabilidad cerca de la mezcla aleatoria (<i>P</i>(<i>ω</i><sub>k</sub> &lt; 2) = 0,09).</td></tr>
+  </tbody>
+</table>
+<figcaption>Priors débilmente informativos del modelo completo, con la estructura jerárquica de Zheng et al. (2006) y Baum (2025). Material Suplementario, Sección S2.</figcaption>
+</figure>
+```
+
+::: texto-chico
+- Reemplazamos los priors uniformes no informativos de @zheng2006 y @baum2025 por priors débilmente informativos, que excluyen valores absurdos en la escala del logaritmo de la tasa de contacto y facilitan el muestreo.
+- La desviación posterior de $\beta$ es cercana a 0,01 y la de $\pi_k$ a 0,07, una fracción mínima de la desviación a priori, de modo que los datos dominan. Con el prior uniforme sobre $1/\omega_k$ de @zheng2006 o con priors más estrechos y más anchos, los resultados no cambian.
+:::
+
+::: notes
+Solo para preguntas. Los parámetros de egos y ocupaciones se estiman como extraídos de distribuciones comunes (pooling parcial), lo que estabiliza la sociabilidad de quienes reportan pocos contactos. La diferencia central con Zheng et al. y DiPrete et al. está en la sobredispersión, pues la uniforme sobre 1/omega deja la mitad de la probabilidad en omega menor que 2. Alfa y pi solo aparecen sumados, por lo que se renormalizan en cada simulación posterior, lo que reduce su correlación de −0,99 a menos de −0,1 sin alterar beta, delta ni omega.
+:::
+
+------------------------------------------------------------------------
+
+## Anexo D. Diagnósticos de convergencia y comparación de modelos {.smaller}
+
+:::::: columns
+::: {.column width="50%"}
+```{=html}
+<figure class="quarto-figure quarto-figure-center">
+<table class="occ-table status-table" style="font-size:0.72em;">
+  <thead>
+    <tr><th style="text-align:left;">Modelo</th><th>Lazo</th><th><i>R̂</i> máx.</th><th>ESS bulk mín.</th><th>ESS tail mín.</th><th>E-BFMI mín.</th></tr>
+  </thead>
+  <tbody>
+    <tr class="grp"><td class="tie" rowspan="2">Barrera</td><td>Cercanos</td><td>1,005</td><td>2.539</td><td>1.937</td><td>0,90</td></tr>
+    <tr><td>Conocidos</td><td>1,005</td><td>2.317</td><td>2.214</td><td>0,85</td></tr>
+    <tr class="grp"><td class="tie" rowspan="2">Completo</td><td>Cercanos</td><td>1,005</td><td>674</td><td>1.272</td><td>0,80</td></tr>
+    <tr><td>Conocidos</td><td>1,006</td><td>432</td><td>671</td><td>0,80</td></tr>
+  </tbody>
+</table>
+<figcaption>NUTS en Stan con cuatro cadenas de 1.000 iteraciones de entrenamiento y 1.000 de muestreo. Ningún ajuste presenta transiciones divergentes ni alcanza la profundidad máxima del árbol. Material Suplementario, Sección S4.</figcaption>
+</figure>
+```
+:::
+
+::: {.column width="50%"}
+```{=html}
+<figure class="quarto-figure quarto-figure-center">
+<table class="occ-table status-table" style="font-size:0.72em;">
+  <thead>
+    <tr><th style="text-align:left;">Modelo</th><th>LOO-CV</th><th>Δelpd (EE)</th><th>% <i>k̂</i> &gt; 0,7</th></tr>
+  </thead>
+  <tbody>
+    <tr class="grp"><td class="tie" colspan="4">Lazos cercanos</td></tr>
+    <tr><td style="text-align:left;">Prevalencia (Poisson)</td><td>51.575</td><td>−3.470 (162)</td><td>0,23</td></tr>
+    <tr><td style="text-align:left;">Efectos de barrera</td><td>47.003</td><td>−1.184 (52)</td><td>0,01</td></tr>
+    <tr><td style="text-align:left;">Completo</td><td><b>44.634</b></td><td>0</td><td>0,02</td></tr>
+    <tr class="grp"><td class="tie" colspan="4">Conocidos</td></tr>
+    <tr><td style="text-align:left;">Prevalencia (Poisson)</td><td>62.068</td><td>−5.819 (234)</td><td>0,43</td></tr>
+    <tr><td style="text-align:left;">Efectos de barrera</td><td>51.741</td><td>−655 (40)</td><td>0,01</td></tr>
+    <tr><td style="text-align:left;">Completo</td><td><b>50.430</b></td><td>0</td><td>0,01</td></tr>
+  </tbody>
+</table>
+<figcaption>Validación cruzada <i>leave-one-out</i> en la escala de Baum (2025), donde un valor menor indica mejor ajuste. Δelpd respecto del modelo completo. Material Suplementario, Sección S5.</figcaption>
+</figure>
+```
+:::
+::::::
+
+::: texto-chico
+- Todos los $\hat{R}$ están por debajo de 1,01 y los tamaños efectivos de muestra superan los 400, de modo que las cadenas convergen a la misma distribución.
+- El ajuste mejora en cada paso, sobre todo al permitir sobredispersión, y la mejora del modelo completo es mayor entre los lazos cercanos, lo que coincide con su mayor segregación explicada.
+:::
+
+::: notes
+Solo para preguntas. La reparametrización del modelo (separar el nivel común de las desviaciones y escribir la verosimilitud de forma compacta) reduce la cadena más lenta de varias horas a entre 3 y 13 minutos, con las mismas posteriores. En los modelos binomiales negativos menos del 0,02% de las celdas tiene k de Pareto mayor a 0,7, por lo que la aproximación PSIS es confiable. Los ajustes del material suplementario tampoco tienen divergencias; seis quedan levemente por sobre R-hat 1,01 o bajo un ESS de 400 en algunos parámetros, y ninguno se usa en el texto principal.
+:::
+
+------------------------------------------------------------------------
+
+## Anexo E. Los resultados se sostienen en especificaciones alternativas {.smaller}
+
+:::::: columns
+::: {.column width="58%"}
+![Coeficientes, contraste entre anclas y $\omega^{\text{prop}}$ promedio en todas las especificaciones. Línea punteada, modelo oficial. Material Suplementario, Figura S7.7.](figuras/S7_7_curva_especificaciones.png){width="100%"}
+:::
+
+::: {.column width="42%"}
+::: {.texto-chico}
+- Reestimamos los modelos sin los egos con destino asignado desde el sostenedor, excluyendo ocupaciones influyentes, con priors alternativos, con la métrica de similitud de los modelos SAOM [@snijders2010] y con sobredispersiones agrupadas por estrato.
+- En todas ellas los coeficientes conservan su signo y su orden. El del destino entre los lazos cercanos varía entre $-0{,}195$ y $-0{,}162$ y el del origen entre $-0{,}137$ y $-0{,}113$.
+- La única conclusión sensible es la forma de U entre los conocidos, que aparece con el corte por terciles y desaparece al excluir las ocupaciones de servicio.
+:::
+:::
+::::::
+
+::: notes
+Solo para preguntas. Sacar una ocupación mueve los coeficientes 0,01 o menos. Sacar las siete de estatus alto reduce los gradientes, pues se pierde la parte de la jerarquía donde son más pronunciados, pero siguen siendo negativos y el destino sigue pesando más en los cercanos. Los priors no cambian nada sustantivo con 30.267 díadas.
+:::
